@@ -32,7 +32,7 @@ var skillset = {
     'AI & ML': [],
     'Security': ['AppSec & Pentest', 'Vuln Triage'],
     'Systems & Infra': ['Cloud & K8s', 'Sandboxing'],
-    'description': `<strong>Google Distributed Cloud (GDC) Security:</strong> Part of the federated security team conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting.`
+    'description': `<strong>Google Distributed Cloud (GDC) Security:</strong> Part of the federated security team conducting security design reviews, threat modeling, vulnerability management and remediation, and pentesting.`
   },
   'Tureis (SenSys)': {
     'Languages': ['Python'],
