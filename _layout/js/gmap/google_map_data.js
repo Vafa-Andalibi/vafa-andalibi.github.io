@@ -6,77 +6,72 @@ window.skillsetCategories = [
 ];
 
 var skillset = {
-  'Agentic Pentesting & Triage': {
+  'Agentic Pentesting': {
     'Languages': ['Python', 'Go'],
     'AI & ML': ['Agentic AI', 'Applied ML'],
-    'Security': ['Pentesting & AppSec', 'Vuln Triage & SAST'],
-    'Systems & Infra': ['Sandboxing', 'Distributed Systems'],
-    'description': `Designed and built autonomous agentic penetration-testing and auditable vulnerability triage systems with isolated sandbox exploit validation across production services.`
+    'Security': ['AppSec & Pentest', 'Vuln Triage'],
+    'Systems & Infra': ['Sandboxing', 'Distributed Sys.'],
+    'description': `<strong>Autonomous Agentic Pentesting &amp; Triage (Google):</strong> Designed and built autonomous agentic penetration-testing and auditable vulnerability triage systems with isolated sandbox exploit validation across production services.`
   },
   'ML Malware Defense': {
     'Languages': ['Python', 'C / C++'],
     'AI & ML': ['Applied ML', 'Adversarial ML'],
-    'Security': ['Malware Analysis', 'Binary & Rev. Eng.'],
-    'Systems & Infra': ['Distributed Systems'],
-    'description': `Deployed real-time ML malware inference pipelines, risk-based review systems, and preload malware detection protecting billions of Android devices on Google Play.`
+    'Security': ['Malware Analysis', 'Reverse Eng.'],
+    'Systems & Infra': ['Distributed Sys.'],
+    'description': `<strong>Google Play ML Malware Defense:</strong> Deployed real-time ML malware inference pipelines, risk-based review systems, and preload malware detection protecting billions of Android devices.`
   },
-  'Distributed Code Indexing': {
+  'Code Indexing': {
     'Languages': ['C / C++', 'Go', 'Python'],
     'AI & ML': ['Applied ML'],
-    'Security': ['Vuln Triage & SAST'],
-    'Systems & Infra': ['Distributed Systems'],
-    'description': `Engineered large-scale distributed code indexing infrastructure covering hundreds of billions of code entities, cutting search latency by 24x and supporting high-throughput ML inference.`
+    'Security': ['Vuln Triage'],
+    'Systems & Infra': ['Distributed Sys.'],
+    'description': `<strong>Distributed Code Indexing (Google):</strong> Engineered large-scale distributed code indexing infrastructure covering hundreds of billions of code entities, cutting search latency by 24x and supporting high-throughput ML inference.`
   },
-  'Cloud Security Reviews': {
+  'Cloud Security': {
     'Languages': ['Go', 'Python'],
     'AI & ML': [],
-    'Security': ['Pentesting & AppSec', 'Vuln Triage & SAST'],
+    'Security': ['AppSec & Pentest', 'Vuln Triage'],
     'Systems & Infra': ['Cloud & K8s', 'Sandboxing'],
-    'description': `Part of the federated security team for Google Distributed Cloud (GDC), conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting.`
+    'description': `<strong>Google Distributed Cloud (GDC) Security:</strong> Part of the federated security team conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting.`
   },
-  'Tureis (SenSys \'27)': {
+  'Tureis (SenSys)': {
     'Languages': ['Python'],
     'AI & ML': ['Transformers', 'Applied ML'],
-    'Security': ['IoT & Network Sec'],
-    'Systems & Infra': ['Edge & Embedded'],
-    'description': `Accepted at ACM SenSys 2027. A self-supervised, sub-megabyte encoder-only Transformer for single- and multi-failure sensor localization in smart homes running locally on Raspberry Pi gateways. Preprint on <a href="https://arxiv.org/abs/2603.10038" target="_blank" rel="noopener">arXiv</a>.`
+    'Security': ['IoT & NetSec'],
+    'Systems & Infra': ['Edge / IoT'],
+    'description': `<strong>Tureis (Accepted, ACM SenSys 2027):</strong> Self-supervised, sub-megabyte encoder-only Transformer for single- and multi-failure sensor localization in smart homes running locally on Raspberry Pi gateways. Preprint on <a href="https://arxiv.org/abs/2603.10038" target="_blank" rel="noopener">arXiv</a>.`
   },
-  'MUD-Visualizer (Black Hat \'20)': {
+  'MUD-Visualizer': {
     'Languages': ['JavaScript'],
     'AI & ML': [],
-    'Security': ['IoT & Network Sec'],
-    'Systems & Infra': ['Edge & Embedded'],
-    'description': `Open-source conflict analyzer and visualizer for IETF RFC 8520 Manufacturer Usage Description (MUD) policies built during my Cisco internship. Presented at Black Hat USA Arsenal 2020, demoed to NIST NCCoE/MITRE, and forked by NIST (NIST-MUD) and CIRA Labs. Available on <a href="https://github.com/iot-onboarding/mud-visualizer" target="_blank" rel="noopener">GitHub</a> and <a href="https://mudmaker.org" target="_blank" rel="noopener">mudmaker.org</a>.`
+    'Security': ['IoT & NetSec'],
+    'Systems & Infra': ['Edge / IoT'],
+    'description': `<strong>MUD-Visualizer (Black Hat USA Arsenal 2020):</strong> Open-source conflict analyzer and visualizer for IETF RFC 8520 MUD policies built during my Cisco internship. Demoed to NIST NCCoE/MITRE and forked by NIST (NIST-MUD) and CIRA Labs. Available on <a href="https://github.com/iot-onboarding/mud-visualizer" target="_blank" rel="noopener">GitHub</a> and <a href="https://mudmaker.org" target="_blank" rel="noopener">mudmaker.org</a>.`
   },
-  'ParadoxCatcher (HICSS \'22)': {
+  'ParadoxCatcher': {
     'Languages': ['Python'],
     'AI & ML': ['Applied ML', 'Adversarial ML'],
-    'Security': ['Pentesting & AppSec'],
+    'Security': ['AppSec & Pentest'],
     'Systems & Infra': [],
-    'description': `Markov-model configuration generator for human-centered browser anti-fingerprinting (HICSS-55 Best Paper Award Nominee). Code on <a href="https://github.com/ParadoxCatcher/ParadoxCatcher" target="_blank" rel="noopener">GitHub</a> and paper <a href="http://hdl.handle.net/10125/80257" target="_blank" rel="noopener">here</a>.`
+    'description': `<strong>ParadoxCatcher (HICSS-55 Best Paper Nominee):</strong> Markov-model configuration generator for human-centered browser anti-fingerprinting. Code on <a href="https://github.com/ParadoxCatcher/ParadoxCatcher" target="_blank" rel="noopener">GitHub</a> and paper <a href="http://hdl.handle.net/10125/80257" target="_blank" rel="noopener">here</a>.`
   },
-  'Securtle (BSidesSTL \'19)': {
+  'Securtle': {
     'Languages': ['Python'],
     'AI & ML': [],
-    'Security': ['IoT & Network Sec'],
-    'Systems & Infra': ['Edge & Embedded'],
-    'description': `Ambient home-network security prototype on Raspberry Pi combining passive and active Bluetooth/BLE and Wi-Fi scanning to communicate real-time IoT network risk (presented at BSidesSTL 2019).`
+    'Security': ['IoT & NetSec'],
+    'Systems & Infra': ['Edge / IoT'],
+    'description': `<strong>Securtle (BSidesSTL 2019):</strong> Ambient home-network security prototype on Raspberry Pi combining passive and active Bluetooth/BLE and Wi-Fi scanning to communicate real-time IoT network risk.`
   },
-  'CxSystem2 & CUDA-Cox': {
+  'CxSystem2 & CUDA': {
     'Languages': ['Python', 'C / C++', 'CUDA'],
     'AI & ML': ['Applied ML'],
     'Security': [],
-    'Systems & Infra': ['GPU / HPC', 'Distributed Systems'],
-    'description': `Open-source GPU-accelerated computational modeling tools: CxSystem/CxSystem2 cortical simulator (EU Human Brain Project Infrastructure Voucher, <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>) and CUDA-Cox effective connectivity analysis (<a href="https://ieeexplore.ieee.org/abstract/document/7549047" target="_blank" rel="noopener">IEEE JSTSP</a>).`
+    'Systems & Infra': ['GPU / HPC', 'Distributed Sys.'],
+    'description': `<strong>CxSystem2 &amp; CUDA-Cox:</strong> Open-source GPU-accelerated computational modeling tools: CxSystem/CxSystem2 cortical simulator (<a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>) and CUDA-Cox effective connectivity analysis (<a href="https://ieeexplore.ieee.org/abstract/document/7549047" target="_blank" rel="noopener">IEEE JSTSP</a>).`
   }
 };
 
-var journal_bibtex = [
-
-
-]
-
-var conference_bibtex = [
+var security_bibtex = [
   `@inproceedings{borhani2027tureis,
     title={Tureis: Transformer-based Unified Resilience for IoT Devices in Smart Homes},
     author={Borhani, Alireza and Andalibi, Vafa and Asgari, Bahar},
@@ -90,14 +85,6 @@ var conference_bibtex = [
     author={Abbott, Jacob and Dev, Jayati and Kim, DongInn and Gopavaram, Shakthidhar Reddy and Iyer, Meera and Sadam, Shivani and Mare, Shrirang and Ringenberg, Tatiana Renae and Andalibi, Vafa and Camp, L Jean},
     booktitle={Proceedings of the Symposium on Usable Security (USEC / NDSS Workshop)},
     year={2023}
-  }`,
-  `@article{garnier2023biophysical,
-    title={Biophysical Parameters Control Signal Transfer in Spiking Network},
-    author={Garnier Artiñano, Tomás and Andalibi, Vafa and Atula, Iiris and Maestri, Matteo and Vanni, Simo},
-    journal={Frontiers in Computational Neuroscience},
-    volume={17},
-    year={2023},
-    url={https://doi.org/10.3389/fncom.2023.1011814}
   }`,
   `@inproceedings{abbott2022privacy,
     title={Privacy Lessons Learnt from Deploying an IoT Ecosystem in the Home},
@@ -117,145 +104,142 @@ var conference_bibtex = [
   `@inproceedings{andalibi2021visualization,
     title={Is Visualization Enough? Evaluating the Efficacy of MUD-Visualizer in Enabling Ease of Deployment for Manufacturer Usage Description (MUD)},
     author={Andalibi, Vafa and Dev, Jayati and Kim, DongInn and Lear, Eliot and Camp, L Jean},
-    booktitle={Annual Computer Security Applications Conference},
+    booktitle={Proceedings of the 37th Annual Computer Security Applications Conference (ACSAC)},
     pages={337--348},
+    year={2021}
+  }`,
+  `@inproceedings{andalibi2021analysis,
+    title={On the Analysis of MUD-Files' Interactions, Conflicts, and Configuration Requirements Before Deployment},
+    author={Andalibi, Vafa and Lear, Eliot and Kim, DongInn and Camp, L Jean},
+    booktitle={Proceedings of the 5th EAI International Conference on Safety and Security in Internet of Things (SaSeIoT), Springer},
     year={2021}
   }`,
   `@inproceedings{andalibi2021making,
     title={Making Access Control Easy in IoT},
     author={Andalibi, Vafa and Dev, Jayati and Kim, DongInn and Lear, Eliot and Camp, L Jean},
-    booktitle={International Symposium on Human Aspects of Information Security and Assurance},
+    booktitle={Proceedings of the IFIP International Symposium on Human Aspects of Information Security and Assurance (HAISA), Springer},
     pages={127--137},
-    year={2021},
-    organization={Springer}
-  }`
-  ,
+    year={2021}
+  }`,
   `@inproceedings{kim2021protecting,
     title={Protecting IoT Devices through Localized Detection of BGP Hijacks for Individual Things},
-    author={Kim, DongInn and Andalibi, Vafa and Camp, Jean},
-    booktitle={2021 IEEE Security and Privacy Workshops (SPW)},
+    author={Kim, DongInn and Andalibi, Vafa and Camp, L Jean},
+    booktitle={Proceedings of the IEEE Security and Privacy Workshops (SPW / SafeThings)},
     pages={260--267},
-    year={2021},
-    organization={IEEE}
-  }`
-  ,
-  `@inproceedings{andalibi2021analysis,
-      title={On the Analysis of MUD-Files’ Interactions, Conflicts, and Configuration Requirements Before Deployment},
-      author={Andalibi, V and Lear, E and Kim, D and Camp, J},
-      booktitle={5th EAI International Conference on Safety and Security in Internet of Things, SaSeIoT. Springer},
-      year={2021}
-    }
-    `,
+    year={2021}
+  }`,
   `@inproceedings{kim2020fingerprinting,
-      title={Fingerprinting Edge and Cloud Services in IoT},
-      author={Kim, DongInn and Andalibi, Vafa and Camp, L Jean},
-      booktitle={2020 13th International Conference on Systematic Approaches to Digital Forensic Engineering (SADFE)},
-      pages={13--21},
-      year={2020},
-      organization={IEEE}
-    }`,
+    title={Fingerprinting Edge and Cloud Services in IoT},
+    author={Kim, DongInn and Andalibi, Vafa and Camp, L Jean},
+    booktitle={Proceedings of the 13th IEEE International Conference on Systematic Approaches to Digital Forensic Engineering (SADFE)},
+    pages={13--21},
+    year={2020}
+  }`,
   `@inproceedings{andalibi2019throwing,
-      title={Throwing MUD into the FOG: Defending IoT and Fog by expanding MUD to Fog network},
-      author={Andalibi, Vafa and Kim, DongInn and Camp, Jean},
-      booktitle={2nd USENIX Workshop on Hot Topics in Edge Computing (HotEdge 19)},
-      year={2019}
-    }`,
+    title={Throwing MUD into the FOG: Defending IoT and Fog by Expanding MUD to Fog Network},
+    author={Andalibi, Vafa and Kim, DongInn and Camp, L Jean},
+    booktitle={Proceedings of the 2nd USENIX Workshop on Hot Topics in Edge Computing (HotEdge)},
+    year={2019}
+  }`,
   `@inproceedings{andalibi2017analysis,
-      title={Analysis of Paradoxes in Fingerprint Countermeasures},
-      author={Andalibi, Vafa and Christophe, Francois and Mikkonen, Tommi and others},
-      booktitle={Proceedings of the 21st Conference of Open Innovations Association FRUCT, University of Helsinki, Helsinki, Finland},
-      year={2017},
-      organization={FRUCT Oy}
-    }`,
-  `@inproceedings{andalibi2015data,
-        title={Data correction for seven activity trackers based on regression models},
-        author={Andalibi, Vafa and Honko, Harri and Christophe, Francois and Viik, Jari},
-        booktitle={37th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
-        pages={1592--1595},
-        year={2015},
-        organization={IEEE}
-      }`,
-  `@inproceedings{christophe2015pattern,
-        title={Pattern recognition with spiking neural networks: a simple training method},
-        author={Christophe, Fran{\c{c}}ois and Mikkonen, Tommi and Andalibi, Vafa and Koskimies, Kai and Laukkarinen, Teemu},
-        booktitle={14th Symposium on Programming Languages and Software Tools},
-        pages={296--308},
-        year={2015}
-      }`,
+    title={Analysis of Paradoxes in Fingerprint Countermeasures},
+    author={Andalibi, Vafa and Christophe, Francois and Mikkonen, Tommi},
+    booktitle={Proceedings of the 21st Conference of Open Innovations Association (FRUCT)},
+    pages={398--401},
+    year={2017}
+  }`
+];
 
-  `@inproceedings{andalibi2016simea,
-        title={SiMEA: a Framework for simulating neurons on Multi-Electrode Array},
-        author={Andalibi, Vafa and Aaltonen, Timo and Christophe, Francois and Mikkonen, Tommi},
-        booktitle={38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
-        pages={5965--5968},
-        year={2016},
-        organization={IEEE}
-      }`,
-  `@article{christophesilico,
-        title={From in-silico Spiking Neural Networks to in-vitro Neural Networks},
-        author={Christophe, Francois and Andalibi, Vafa and Lenk, Kerstin and Mikkonen, Tommi and Hyttinen, Jari},
-        booktitle={38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
-        year={2016},
-      }`,
-
-  `@article{christophe2015survey,
-        title={Survey and evaluation of neural computation models for bio-integrated systems},
-        author={Christophe, Francois and Andalibi, Vafa and Laukkarinen, Teemu and Mikkonen, Tommi and Koskimies, Kai},
-        journal={Nano Communication Networks},
-        volume={6},
-        number={4},
-        pages={155--165},
-        year={2015},
-        publisher={Elsevier}
-      }`,
-  `@article{honko2015w2e,
-        title={W2E---Wellness Warehouse Engine for Semantic Interoperability of Consumer Health Data},
-        author={Honko, Harri and Andalibi, Vafa and Aaltonen, Timo and Parak, Jakub and Saaranen, Mika and Viik, Jari and Korhonen, Ilkka},
-        booktitle={IEEE journal of biomedical and health informatics},
-        volume={20},
-        number={6},
-        pages={1632--1639},
-        year={2015},
-        publisher={IEEE}
-      }`,
+var biomed_bibtex = [
+  `@article{garnier2023biophysical,
+    title={Biophysical Parameters Control Signal Transfer in Spiking Network},
+    author={Garnier Artiñano, Tomás and Andalibi, Vafa and Atula, Iiris and Maestri, Matteo and Vanni, Simo},
+    journal={Frontiers in Computational Neuroscience},
+    volume={17},
+    year={2023},
+    url={https://doi.org/10.3389/fncom.2023.1011814}
+  }`,
   `@article{andalibi2019controlling,
-        title={Controlling complexity of cerebral cortex simulations—I: CxSystem, a flexible cortical simulation framework},
-        author={Andalibi, Vafa and Hokkanen, Henri and Vanni, Simo},
-        booktitle={Neural computation},
-        volume={31},
-        number={6},
-        pages={1048--1065},
-        year={2019},
-        publisher={MIT Press}
-      }`,
+    title={Controlling Complexity of Cerebral Cortex Simulations---I: CxSystem, a Flexible Cortical Simulation Framework},
+    author={Andalibi, Vafa and Hokkanen, Henri and Vanni, Simo},
+    journal={Neural Computation (MIT Press)},
+    volume={31},
+    number={6},
+    pages={1048--1065},
+    year={2019}
+  }`,
   `@article{hokkanen2019controlling,
-        title={Controlling complexity of cerebral cortex simulations—II: Streamlined microcircuits},
-        author={Hokkanen, Henri and Andalibi, Vafa and Vanni, Simo},
-        booktitle={Neural computation},
-        volume={31},
-        number={6},
-        pages={1066--1084},
-        year={2019},
-        publisher={MIT Press}
-      }`,
+    title={Controlling Complexity of Cerebral Cortex Simulations---II: Streamlined Microcircuits},
+    author={Hokkanen, Henri and Andalibi, Vafa and Vanni, Simo},
+    journal={Neural Computation (MIT Press)},
+    volume={31},
+    number={6},
+    pages={1066--1084},
+    year={2019}
+  }`,
   `@article{christophe2017building,
-        title={Building wireless sensor networks with biological cultures: components and integration challenges},
-        author={Christophe, Francois and Laukkarinen, Teemu and Mikkonen, Tommi and Massera, Jonathan and Andalibi, Vafa},
-        booktitle={International Journal of Parallel, Emergent and Distributed Systems},
-        volume={32},
-        number={1},
-        pages={56--73},
-        year={2017},
-        publisher={Taylor \& Francis}
-      }`,
+    title={Building Wireless Sensor Networks with Biological Cultures: Components and Integration Challenges},
+    author={Christophe, Francois and Laukkarinen, Teemu and Mikkonen, Tommi and Massera, Jonathan and Andalibi, Vafa},
+    journal={International Journal of Parallel, Emergent and Distributed Systems},
+    volume={32},
+    number={1},
+    pages={56--73},
+    year={2017}
+  }`,
   `@article{andalibi2016effective,
-        title={Effective Connectivity Analysis in Brain Networks: A GPU-Accelerated Implementation of the Cox Method},
-        author={Andalibi, Vafa and Christophe, Francois and Laukkarinen, Teemu and Mikkonen, Tommi},
-        booktitle={IEEE Journal of Selected Topics in Signal Processing},
-        volume={10},
-        number={7},
-        pages={1226--1237},
-        year={2016},
-        publisher={IEEE}
-      }`
-]
+    title={Effective Connectivity Analysis in Brain Networks: A GPU-Accelerated Implementation of the Cox Method},
+    author={Andalibi, Vafa and Christophe, Francois and Laukkarinen, Teemu and Mikkonen, Tommi},
+    journal={IEEE Journal of Selected Topics in Signal Processing (JSTSP)},
+    volume={10},
+    number={7},
+    pages={1226--1237},
+    year={2016},
+    url={https://ieeexplore.ieee.org/abstract/document/7549047}
+  }`,
+  `@inproceedings{andalibi2016simea,
+    title={SiMEA: A Framework for Simulating Neurons on Multi-Electrode Array},
+    author={Andalibi, Vafa and Aaltonen, Timo and Christophe, Francois and Mikkonen, Tommi},
+    booktitle={Proceedings of the 38th Annual International Conference of the IEEE EMBC},
+    pages={5965--5968},
+    year={2016},
+    note={Student Paper Competition Open Finalist}
+  }`,
+  `@inproceedings{christophesilico,
+    title={From In-Silico Spiking Neural Networks to In-Vitro Neural Networks},
+    author={Christophe, Francois and Andalibi, Vafa and Lenk, Kerstin and Mikkonen, Tommi and Hyttinen, Jari},
+    booktitle={Proceedings of the 38th Annual International Conference of the IEEE EMBC},
+    year={2016}
+  }`,
+  `@article{honko2015w2e,
+    title={W2E---Wellness Warehouse Engine for Semantic Interoperability of Consumer Health Data},
+    author={Honko, Harri and Andalibi, Vafa and Aaltonen, Timo and Parak, Jakub and Saaranen, Mika and Viik, Jari and Korhonen, Ilkka},
+    journal={IEEE Journal of Biomedical and Health Informatics (JBHI)},
+    volume={20},
+    number={6},
+    pages={1632--1639},
+    year={2015}
+  }`,
+  `@article{christophe2015survey,
+    title={Survey and Evaluation of Neural Computation Models for Bio-Integrated Systems},
+    author={Christophe, Francois and Andalibi, Vafa and Laukkarinen, Teemu and Mikkonen, Tommi and Koskimies, Kai},
+    journal={Nano Communication Networks (Elsevier)},
+    volume={6},
+    number={4},
+    pages={155--165},
+    year={2015}
+  }`,
+  `@inproceedings{andalibi2015data,
+    title={Data Correction for Seven Activity Trackers Based on Regression Models},
+    author={Andalibi, Vafa and Honko, Harri and Christophe, Francois and Viik, Jari},
+    booktitle={Proceedings of the 37th Annual International Conference of the IEEE EMBC},
+    pages={1592--1595},
+    year={2015}
+  }`,
+  `@inproceedings{christophe2015pattern,
+    title={Pattern Recognition with Spiking Neural Networks: A Simple Training Method},
+    author={Christophe, Fran{\\c{c}}ois and Mikkonen, Tommi and Andalibi, Vafa and Koskimies, Kai and Laukkarinen, Teemu},
+    booktitle={Proceedings of the 14th Symposium on Programming Languages and Software Tools (SPLST)},
+    pages={296--308},
+    year={2015}
+  }`
+];

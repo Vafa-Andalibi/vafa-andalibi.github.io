@@ -696,12 +696,35 @@
 		// 	});
 		// }
 
-		$('.obf-email').on('click', function (e) {
-			e.preventDefault();
+		$('.obf-email').each(function () {
 			var user = $(this).data('u');
 			var domain = $(this).data('d');
 			if (user && domain) {
-				window.location.href = 'mailto:' + user + '@' + domain;
+				$(this).attr('href', 'mailto:' + user + '@' + domain);
+			}
+		});
+
+		$('.copy-email-btn').on('click', function (e) {
+			e.preventDefault();
+			var $btn = $(this);
+			var email = $btn.data('u') + '@' + $btn.data('d');
+			var origHtml = $btn.data('orig') || $btn.html();
+			$btn.data('orig', origHtml);
+			var showCopied = function () {
+				$btn.html('<i class="fa fa-check"></i> Copied: ' + email);
+				setTimeout(function () { $btn.html(origHtml); }, 2200);
+			};
+			if (navigator.clipboard && navigator.clipboard.writeText) {
+				navigator.clipboard.writeText(email).then(showCopied, function () {
+					window.prompt('Copy email address:', email);
+				});
+			} else {
+				var tmp = document.createElement('textarea');
+				tmp.value = email;
+				document.body.appendChild(tmp);
+				tmp.select();
+				try { document.execCommand('copy'); showCopied(); } catch (err) { window.prompt('Copy email address:', email); }
+				document.body.removeChild(tmp);
 			}
 		});
 

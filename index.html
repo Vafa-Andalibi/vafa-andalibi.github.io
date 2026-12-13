@@ -111,7 +111,7 @@
                         <ul class="personal-details">
                             <li>
                                 Email:<br>
-                                <a href="#contact" class="obf-email" data-u="vafa" data-d="andalibi.me"><span style="color: #2A94C2">vafa [at] andalibi [dot] me</span></a>
+                                <a href="#" class="obf-email" data-u="vafa" data-d="andalibi.me"><span style="color: #2A94C2">vafa [at] andalibi [dot] me</span></a>
                             </li>
                             <li>
                                 Focus Areas:<br>
@@ -131,8 +131,9 @@
                     </div>
                     <div class="span6">
                         <h3 class="text-uppercase">About me</h3>
-                        <p>I am a Senior Security Software Engineer at Google in New York, with a Ph.D. in Computer Science from Indiana University Bloomington and a double-major M.Sc. in Biomedical Engineering and Communication Systems &amp; Networks from Tampere University of Technology.</p>
-                        <p>At Google, I build autonomous agentic pentesting and vulnerability triage systems, large-scale code indexing infrastructure, and real-time ML malware defenses protecting billions of Android devices, and contribute to federated security engineering on Google Distributed Cloud. Outside Google, I stay active in peer-reviewed research on resilient edge/IoT systems and hardware security, review for <em>IEEE Micro</em>, and previously taught <em>Application Security</em> as an Adjunct Professor at NYU Tandon.</p>
+                        <p>I work on hard problems where AI and systems security collide, especially the ones where off-the-shelf models break as soon as an adversary shows up.</p>
+                        <p>Over the past five years at Google in New York, my work has covered real-time ML malware defenses protecting billions of Android devices, large-scale distributed code indexing, federated security reviews on Google Distributed Cloud, and most recently, autonomous agentic systems for penetration testing and auditable vulnerability triage.</p>
+                        <p>Outside of Google, I stay close to open research and teaching. I collaborate with university labs on lightweight ML for resilient edge/IoT systems and hardware security, review for <em>IEEE Micro</em>, and previously taught <em>Application Security</em> at NYU Tandon.</p>
                     </div>
                 </div>
             </div>
@@ -159,12 +160,15 @@
                     </div>
                     <div class="span9">
                         <div class="cv-item">
-                            <h3 class="text-uppercase">Overview</h3>
-                            <p>Started as a Software Engineer on Android Security and Privacy and promoted to Senior Security Software Engineer in late 2024.</p>
+                            <h3 class="text-uppercase">Cloud Security &amp; Agentic Systems</h3>
                             <ul>
                                 <li>Architected autonomous agentic penetration-testing and auditable vulnerability triage systems with sandboxed exploit validation across internal services.</li>
-                                <li>Part of the federated security team for Google Distributed Cloud (GDC), conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting across multiple cloud layers.</li>
-                                <li>Engineered large-scale distributed code indexing infrastructure for high-throughput ML inference, and deployed real-time ML malware detection and risk-based review systems protecting 3B+ Android devices on Google Play (2025 Google Spot Bonus).</li>
+                                <li>Contributed to federated security engineering for Google Distributed Cloud (GDC), conducting design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting across multiple cloud layers.</li>
+                            </ul>
+                            <h3 class="text-uppercase" style="margin-top: 18px;">Android Security &amp; Privacy</h3>
+                            <ul>
+                                <li>Engineered large-scale distributed code indexing infrastructure supporting high-throughput ML inference.</li>
+                                <li>Deployed real-time ML malware detection, preload malware defense, and risk-based review systems protecting 3B+ Android devices on Google Play (2025 Google Spot Bonus).</li>
                                 <li>Served as Hardware Section Lead for Google CTF 2022 (2022 Google Spot Bonus).</li>
                             </ul>
                         </div>
@@ -298,11 +302,12 @@
                             <p><span>My Skills</span></p>
                             <h1>Project to Skill Mapping</h1>
                         </div>
-                        <p class="skill-hint">Hover to highlight connections. Click or tap any project or skill for details.</p>
+                        <p class="skill-hint">Hover to highlight connections. Click or tap any project, skill, or button below for details.</p>
                     </div>
                 </div>
                 <div class="skill-wheel-wrapper">
                     <svg id="skill_svg" role="img" aria-label="Interactive Project to Skill Chord Diagram"></svg>
+                    <div id="skill-quick-pills" aria-label="Quick project selector"></div>
                     <div id="skill-detail-card" aria-live="polite"></div>
                 </div>
             </div>
@@ -329,7 +334,7 @@
                     <div class="span9">
                         <div class="cv-item">
                             <h3 class="text-uppercase">Doctor of Philosophy</h3>
-                            <p>Advised by <a href="http://ljean.com/index.php" target="_blank" rel="noopener">Prof. L. Jean Camp</a> and <a href="https://luddy.indiana.edu/contact/profile/?Martin_Swany" target="_blank" rel="noopener">Prof. Martin Swany</a>. My dissertation, <em>Leveraging Machine Learning for End-User Security and Privacy Protection</em>, focused on strengthening security and privacy defenses across the network stack: human-centered browser anti-fingerprinting at the application layer, IETF RFC 8520 MUD network micro-segmentation for IoT and Fog networks at the network layer, and deep learning for reverse engineering stripped IoT firmware binaries close to the hardware layer.</p>
+                            <p>Advised by <a href="https://cci.charlotte.edu/people/linda-j-camp/" target="_blank" rel="noopener">Prof. L. Jean Camp</a> and <a href="https://luddy.iu.edu/people/swany-martin.html" target="_blank" rel="noopener">Prof. Martin Swany</a>. My dissertation, <em>Leveraging Machine Learning for End-User Security and Privacy Protection</em>, focused on strengthening security and privacy defenses across the network stack: human-centered browser anti-fingerprinting at the application layer, IETF RFC 8520 MUD network micro-segmentation for IoT and Fog networks at the network layer, and deep learning for reverse engineering stripped IoT firmware binaries close to the hardware layer.</p>
                         </div>
                     </div>
                 </div>
@@ -380,7 +385,18 @@
                         </p>
                     </div>
                 </div>
-                <div id="conference-papers" class="row cv-section"></div>
+                <div class="row cv-section">
+                    <div class="span12">
+                        <h3 class="pub-section-heading">Cybersecurity, IoT &amp; Systems</h3>
+                    </div>
+                    <div id="security-papers"></div>
+                </div>
+                <div class="row cv-section">
+                    <div class="span12">
+                        <h3 class="pub-section-heading">Computational Modeling, Signal Processing &amp; Healthcare Systems</h3>
+                    </div>
+                    <div id="biomed-papers"></div>
+                </div>
             </div>
 
             <!-- /// HONORS & AWARDS //////// -->
@@ -390,19 +406,6 @@
                         <div class="headline">
                             <p><span>My Achievements</span></p>
                             <h1>Honors and Awards</h1>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="row cv-section">
-                    <div class="span4">
-                        <div class="cv-section-title">
-                            <h1><span style="font-size:18px">IEEE Micro Reviewer Certificate (2025)</span></h1>
-                        </div>
-                    </div>
-                    <div class="span8">
-                        <div class="cv-item">
-                            <p>Awarded the 2025 IEEE Computer Society Reviewer Certificate for peer reviewing in <em>IEEE Micro</em> (Special Issue on AI for Hardware and Hardware for AI, 2025–2026, Web of Science ResearcherID <code>OIU-1419-2025</code>).</p>
                         </div>
                     </div>
                 </div>
@@ -436,12 +439,12 @@
                 <div class="row cv-section">
                     <div class="span4">
                         <div class="cv-section-title">
-                            <h1><span style="font-size:18px">1st Place, SANS BootUp CTF &amp; GIAC Advisory Board</span></h1>
+                            <h1><span style="font-size:18px">1st Place, SANS BootUp CTF (2021)</span></h1>
                         </div>
                     </div>
                     <div class="span8">
                         <div class="cv-item">
-                            <p>Placed 1st in the SANS BootUp CTF at Black Hat USA 2021. Member of the invitation-only GIAC/SANS Advisory Board (2022–Present) and holder of five GIAC certifications (Adversarial AI, GMLE, GXPN, GASF, GREM).</p>
+                            <p>Placed 1st in the SANS BootUp Capture The Flag competition at Black Hat USA 2021.</p>
                         </div>
                     </div>
                 </div>
@@ -449,12 +452,12 @@
                 <div class="row cv-section">
                     <div class="span4">
                         <div class="cv-section-title">
-                            <h1><span style="font-size:18px">Black Hat USA Arsenal &amp; EU HBP Voucher (2020)</span></h1>
+                            <h1><span style="font-size:18px">Black Hat USA Arsenal (2020)</span></h1>
                         </div>
                     </div>
                     <div class="span8">
                         <div class="cv-item">
-                            <p>Selected to present <em>MUD-Visualizer</em> at Black Hat USA 2020 Arsenal (forked by NIST and CIRA Labs), and awarded an EU Human Brain Project Infrastructure Voucher for <code>CxSystem2</code>.</p>
+                            <p>Selected to present <em>MUD-Visualizer</em> at Black Hat USA 2020 Arsenal, later demoed to NIST NCCoE/MITRE and forked by NIST (<code>NIST-MUD</code>) and CIRA Labs.</p>
                         </div>
                     </div>
                 </div>
@@ -470,101 +473,6 @@
                             <p>Ranked 1st out of 20+ teams in the HackIN Reverse Engineering Hackathon in Indianapolis (Booz Allen Hamilton &amp; IN3) and won the $4,000 first prize.</p>
                             <img class="honors-img" src="_layout/images/experience_icons/hackin.jpg" alt="HackIN 2019 First Place">
                         </div>
-                    </div>
-                </div>
-
-                <div class="row cv-section">
-                    <div class="span4">
-                        <div class="cv-section-title">
-                            <h1><span style="font-size:18px">IEEE EMBS Student Paper Open Finalist (2016)</span></h1>
-                        </div>
-                    </div>
-                    <div class="span8">
-                        <div class="cv-item">
-                            <p><em>SiMEA: A Framework for Simulating Neurons on Multi-Electrode Array</em> was selected as an Open Finalist in the Student Paper Competition at the 38th Annual International Conference of the IEEE EMBC.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- /// HOBBIES & INTERESTS //////// -->
-            <div id="portfolio">
-                <div class="row">
-                    <div class="span12 text-center">
-                        <div class="headline">
-                            <p><span>My Hobbies &amp;</span></p>
-                            <h1>Interests</h1>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="span12">
-                        <ul class="interests-list">
-                            <li>
-                                <p><i class="ifc-music"></i> Music</p>
-                                <div class="interest-details">
-                                    <i class="ifc-music"></i>
-                                    <strong>Music</strong>
-                                    <p>Music is a lifelong interest. I occasionally compose and arrange music and play four instruments: Piano, Tar, Setar, and Tonbak. I was also a member of Teekkarikuoro, the engineering student choir in Tampere, and enjoy classical, jazz, and traditional Iranian music.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-bookmark"></i> Reading</p>
-                                <div class="interest-details">
-                                    <i class="ifc-bookmark"></i>
-                                    <strong>Papers &amp; Articles</strong>
-                                    <p>I follow security and systems venues such as IEEE S&amp;P, USENIX Security, ACM CCS, IEEE TIFS, and IEEE Micro, alongside technical reporting in MIT Technology Review and Wired.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-code"></i> Coding</p>
-                                <div class="interest-details">
-                                    <i class="ifc-code"></i>
-                                    <strong>Programming</strong>
-                                    <p>I enjoy building real systems and prototypes across languages. Research is most rewarding to me when ideas turn into working, testable software.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-smartphone_tablet"></i> Hardware</p>
-                                <div class="interest-details">
-                                    <i class="ifc-smartphone_tablet"></i>
-                                    <strong>Hardware &amp; Gadgets</strong>
-                                    <p>I enjoy experimenting with embedded boards and development hardware, from Raspberry Pi clusters to microcontrollers and hardware security tooling.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-sea_waves"></i> Sports</p>
-                                <div class="interest-details">
-                                    <i class="ifc-sea_waves"></i>
-                                    <strong>Sports</strong>
-                                    <p>Jogging, volleyball, and swimming help keep me grounded. Staying consistent with physical training is one of the best ways to keep a clear head.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-radio_tower"></i> Podcasts</p>
-                                <div class="interest-details">
-                                    <i class="ifc-radio_tower"></i>
-                                    <strong>Podcasts</strong>
-                                    <p>I listen to security, engineering, and science podcasts during commutes and downtime.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-north_direction"></i> Mentoring</p>
-                                <div class="interest-details">
-                                    <i class="ifc-north_direction"></i>
-                                    <strong>Mentoring</strong>
-                                    <p>I volunteered as a tutor for incoming exchange students at TUT and later mentored undergraduate and graduate research students at Indiana University and UMD.</p>
-                                </div>
-                            </li>
-                            <li>
-                                <p><i class="ifc-slr_large_lens"></i> Photography</p>
-                                <div class="interest-details">
-                                    <i class="ifc-slr_large_lens"></i>
-                                    <strong>Photography</strong>
-                                    <p>Photography is one of my favorite hobbies. It sharpens how I notice details and framing, and I hold an official photography certificate from the Iranian Ministry of Culture.</p>
-                                </div>
-                            </li>
-                        </ul>
                     </div>
                 </div>
             </div>
@@ -590,17 +498,20 @@
                                 <ul class="contact-info">
                                     <li>
                                         <i class="ifc-message"></i>
-                                        <a href="#contact" class="obf-email" data-u="vafa" data-d="andalibi.me">vafa [at] andalibi [dot] me</a>
+                                        <a href="#" class="obf-email" data-u="vafa" data-d="andalibi.me">vafa [at] andalibi [dot] me</a>
                                     </li>
                                 </ul>
                             </div>
                             <div class="span7">
                                 <h2 class="text-uppercase">Links &amp; Profiles</h2>
-                                <p>You can find my papers, open-source repositories, and updates below:</p>
+                                <p>You can find my papers, projects, and updates below:</p>
                                 <div class="contact-links-grid">
-                                    <a href="#contact" class="contact-link-btn obf-email" data-u="vafa" data-d="andalibi.me">
+                                    <a href="#" class="contact-link-btn obf-email" data-u="vafa" data-d="andalibi.me">
                                         <i class="fa fa-envelope"></i> Email Me
                                     </a>
+                                    <button type="button" class="contact-link-btn copy-email-btn" data-u="vafa" data-d="andalibi.me" style="cursor: pointer;">
+                                        <i class="fa fa-copy"></i> Copy Email
+                                    </button>
                                     <a href="https://scholar.google.com/citations?user=v7wusOcAAAAJ" target="_blank" rel="noopener" class="contact-link-btn">
                                         <i class="fa fa-book"></i> Google Scholar
                                     </a>

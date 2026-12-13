@@ -118,10 +118,10 @@
     return d.endAngle + offset;
   }
 
-  // Canonical logical geometry (scaled cleanly to any viewport via auto-fitted SVG viewBox)
-  var innerRadius = 155;
-  var outerRadius = 185;
-  var labelOffset = 10;
+  // Canonical logical geometry (tight radii + crisp 16px font = high readability on all screens)
+  var innerRadius = 150;
+  var outerRadius = 176;
+  var labelOffset = 9;
 
   var chord = d3.layout
     .chord()
@@ -173,8 +173,22 @@
         if (idx === null) return 1;
         if (d.index === idx) return 1;
         var connected = matrix[idx][d.index] > 0 || matrix[d.index][idx] > 0;
-        return connected ? 1 : 0.28;
+        return connected ? 1 : 0.22;
+      })
+      .style("font-weight", function (d) {
+        if (idx === null) return "400";
+        return d.index === idx ? "700" : "400";
       });
+
+    var pills = document.querySelectorAll(".skill-quick-pill");
+    for (var i = 0; i < pills.length; i++) {
+      var pillIdx = parseInt(pills[i].getAttribute("data-idx"), 10);
+      if (idx !== null && pillIdx === idx) {
+        pills[i].classList.add("active");
+      } else {
+        pills[i].classList.remove("active");
+      }
+    }
   }
 
   function showDetailCard(idx) {
@@ -394,8 +408,8 @@
     }
   });
 
-  var catRingRadius = Math.max(310, outerRadius + labelOffset + maxTextLen + 18);
-  var catLabelRadius = catRingRadius + 20;
+  var catRingRadius = Math.max(270, outerRadius + labelOffset + maxTextLen + 14);
+  var catLabelRadius = catRingRadius + 19;
 
   // 4. Draw outer category ring segments directly from actual group angle spans
   var groups = chord.groups();
@@ -466,7 +480,7 @@
   // 5. Auto-fit a symmetric square viewBox around the actual rendered bounding box
   //    so zero labels or rings can ever clip on any device or zoom level.
   function fitViewBox() {
-    var halfExtent = catLabelRadius + 28;
+    var halfExtent = catLabelRadius + 24;
     try {
       var bbox = rootG.node().getBBox();
       if (bbox && bbox.width > 0 && bbox.height > 0) {
@@ -476,7 +490,7 @@
           Math.abs(bbox.x + bbox.width),
           Math.abs(bbox.y + bbox.height)
         );
-        halfExtent = Math.ceil(maxSide + 24);
+        halfExtent = Math.ceil(maxSide + 18);
       }
     } catch (e) {
       // Fallback to computed radius
@@ -487,6 +501,38 @@
   fitViewBox();
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(fitViewBox);
+  }
+
+  // 6. Populate quick-select project pills below the wheel for effortless tap/click exploration
+  var pillContainer = document.getElementById("skill-quick-pills");
+  if (pillContainer) {
+    pillContainer.innerHTML = allProjects
+      .map(function (projName, idx) {
+        return (
+          '<button type="button" class="skill-quick-pill" data-idx="' +
+          idx +
+          '">' +
+          projName +
+          "</button>"
+        );
+      })
+      .join("");
+
+    var pillBtns = pillContainer.querySelectorAll(".skill-quick-pill");
+    for (var b = 0; b < pillBtns.length; b++) {
+      pillBtns[b].addEventListener("click", function () {
+        var targetIdx = parseInt(this.getAttribute("data-idx"), 10);
+        if (lockedIndex === targetIdx) {
+          lockedIndex = null;
+          highlightNode(null);
+          showDetailCard(null);
+        } else {
+          lockedIndex = targetIdx;
+          highlightNode(targetIdx);
+          showDetailCard(targetIdx);
+        }
+      });
+    }
   }
 
   // Clicking empty space on the SVG clears locked highlight

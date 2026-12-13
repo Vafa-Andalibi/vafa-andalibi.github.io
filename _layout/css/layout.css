@@ -82,6 +82,35 @@
 		color: #1f5a85;
 		text-decoration: underline;
 	}
+	.pub-section-heading {
+		margin: 10px 0 18px 0;
+		padding-bottom: 8px;
+		border-bottom: 2px solid #252525;
+		font-family: 'Oswald', sans-serif;
+		font-size: 20px;
+		font-weight: 400;
+		letter-spacing: 0.6px;
+		text-transform: uppercase;
+		color: #252525;
+	}
+	.cv-subrole {
+		margin: 16px 0 6px 0;
+		font-family: 'PT Sans', sans-serif;
+		font-size: 15px;
+		font-weight: 700;
+		color: #222;
+	}
+	.cv-subrole:first-of-type {
+		margin-top: 4px;
+	}
+	.cv-item ul {
+		margin-top: 4px;
+		margin-bottom: 12px;
+	}
+	.cv-item ul li {
+		margin-bottom: 8px;
+		line-height: 1.55;
+	}
 	.pub-entry {
 		float: none !important;
 		margin-left: 0 !important;

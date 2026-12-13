@@ -79,10 +79,10 @@
     }
   }
 
-  if (typeof journal_bibtex !== "undefined" && journal_bibtex.length) {
-    renderEntries(journal_bibtex, "#journal-papers");
+  if (typeof security_bibtex !== "undefined" && security_bibtex.length) {
+    renderEntries(security_bibtex, "#security-papers");
   }
-  if (typeof conference_bibtex !== "undefined" && conference_bibtex.length) {
-    renderEntries(conference_bibtex, "#conference-papers");
+  if (typeof biomed_bibtex !== "undefined" && biomed_bibtex.length) {
+    renderEntries(biomed_bibtex, "#biomed-papers");
   }
 })();
