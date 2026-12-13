@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html class="no-js">
+<html lang="en" class="no-js">
 
 <head>
     <meta name="google-site-verification" content="2I5keJWpgSynDcjv0-m1lHk1kLHz99yp3ADQwJSXftA" />
-    <meta name="google-site-verification" content="2I5keJWpgSynDcjv0-m1lHk1kLHz99yp3ADQwJSXftA" />
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1,requiresActiveX=true">
-    <title> Vafa Andalibi | Personal Website </title>
-    <meta name="description" content=" add description  ... ">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Vafa Andalibi, Ph.D. | Personal Website</title>
+    <meta name="description" content="Vafa Andalibi, Ph.D. Senior Security Software Engineer at Google and cybersecurity researcher working on agentic AI security, adversarial ML, malware defense, and IoT/hardware security.">
     <!-- /// Favicons ////////  -->
     <link rel="apple-touch-icon-precomposed" sizes="144x144" href="apple-touch-icon-144-precomposed.png">
     <link rel="shortcut icon" href="favicon.png">
@@ -20,8 +19,6 @@
     <!-- /// JS Plugins CSS ////////  -->
     <link rel="stylesheet" href="_layout/js/bxslider/jquery.bxslider.css">
     <link rel="stylesheet" href="_layout/js/magnificpopup/magnific-popup.css">
-    <!-- /// Skin CSS ////////  -->
-    <!-- <link rel="stylesheet" href="_layout/css/skins/default.css">  -->
     <!-- /// Google Fonts ////////  -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Sans:400,700">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:400,300,700">
@@ -32,50 +29,19 @@
     <link rel="stylesheet" href="_layout/css/iconfontcustom/icon-font-custom.css">
     <!-- /// Cross-browser CSS3 animations ////////  -->
     <link rel="stylesheet" href="_layout/css/animate/animate.min.css">
-    <!-- /// Cross-browser CSS3 animations ////////  -->
+    <!-- /// Skills Wheel CSS ////////  -->
     <link rel="stylesheet" href="_layout/css/skills.css">
     <!-- /// Modernizr ////////  -->
     <script src="_layout/js/modernizr-2.6.2.min.js"></script>
-    <!-- uncommment the following for tracking -->
-    <script>
-        ! function (g, s, q, r, d) {
-            r = g[r] = g[r] || function () {
-                (r.q = r.q || []).push(
-                    arguments)
-            };
-            d = s.createElement(q);
-            q = s.getElementsByTagName(q)[0];
-            d.src = '//d1l6p2sc9645hc.cloudfront.net/tracker.js';
-            q.parentNode.
-                insertBefore(d, q)
-        }(window, document, 'script', '_gs');
-        _gs('GSN-145480-H');
-    </script>
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r;
-            i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date();
-            a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0];
-            a.async = 1;
-            a.src = g;
-            m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-        ga('create', 'UA-67087142-1', 'auto');
-        ga('send', 'pageview');
-    </script>
 </head>
 
 <body>
-    <div id="tooltip"></div>
-    <div class="span3" id="projectdescription"></div>
     <div id="pageloader">
         <div class="loader-img">
-            <img src="_layout/images/loader.gif" alt="">
+            <img src="_layout/images/loader.gif" alt="Loading">
         </div>
     </div>
+
     <div id="wrap">
         <div id="header">
             <!-- /// HEADER  //////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
@@ -85,66 +51,49 @@
                     <div class="parallax-content-inner">
                         <div class="row">
                             <div class="span12 text-center">
-                                <div class="headline">
-                                    <h1>Vafa Andalibi</h1>
-                                    <p ><span class="subtitle-headline">Security SW Engineer at <img
-                                                src="_layout/images/g.gif" alt="Google" width="25%"
-                                                style="vertical-align: middle;"></span>
-                                            </p>
+                                <div class="hero-card">
+                                    <div class="headline">
+                                        <h1>Vafa Andalibi</h1>
+                                        <p><span class="subtitle-headline">Senior Security Software Engineer at <img
+                                                    src="_layout/images/g.gif" alt="Google"
+                                                    class="hero-google-logo"></span></p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <a href="#personal-profile">
+                    <a href="#personal-profile" aria-label="Scroll to About Me">
                         <i class="ifc-down4"></i>
                     </a>
                 </div>
             </div>
             <!-- end .parallax -->
+
             <div id="nav">
                 <div class="row">
                     <div class="span3">
-                        <!-- // Logo // -->
-                        <a href="index.html" id="logo">
-                            Vafa Andalibi
-                        </a>
+                        <a href="index.html" id="logo">Vafa Andalibi</a>
                     </div>
                     <div class="span9">
-                        <a href="#" id="mobile-menu-trigger">
+                        <a href="#" id="mobile-menu-trigger" aria-label="Toggle Menu">
                             <i class="fa fa-bars"></i>
                         </a>
-                        <!-- // Menu // -->
                         <ul class="sf-menu" id="menu">
-                            <li>
-                                <a href="#personal-profile">About me</a>
-                            </li>
-                            <li>
-                                <a href="#education">Education</a>
-                            </li>
-                            <li>
-                                <a href="#skills">Skills</a>
-                            </li>
-                            <li>
-                                <a href="#publications">Publications</a>
-                            </li>
-                            <li>
-                                <a href="#work-experience">Experience</a>
-                            </li>
-
-                            <li>
-                                <a href="#honors">Honors</a>
-                            </li>
-                            <li>
-                                <a href="#contact">Contact</a>
-                            </li>
+                            <li><a href="#personal-profile">About me</a></li>
+                            <li><a href="#work-experience">Experience</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#education">Education</a></li>
+                            <li><a href="#publications">Publications</a></li>
+                            <li><a href="#honors">Honors</a></li>
+                            <li><a href="#contact">Contact</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
-        <a name="about">
-        </a>
+
         <div id="content">
+            <!-- /// ABOUT ME //////// -->
             <div id="personal-profile">
                 <div class="row">
                     <div class="span12 text-center">
@@ -156,746 +105,538 @@
                 </div>
                 <div class="row">
                     <div class="span3">
-                        <img class="responsive-img" src="_content/backgrounds/andalibi.jpg" alt="">
-                    </div>
-                    <div class="span3", style="display: none;">
-                        <img class="responsive-img" src="_content/backgrounds/andalibi 2.jpg" alt="">
-                    </div>
-                    <div class="span3", style="display: none;">
-                        <img class="responsive-img" src="_content/backgrounds/andalibi 3.jpg" alt="">
-                    </div>
-                    <div class="span3", style="display: none;">
-                        <img class="responsive-img" src="_content/backgrounds/vafa andalibi.jpg" alt="">
-                    </div>
-                    <div class="span3", style="display: none;">
-                        <img class="responsive-img" src="_content/backgrounds/vafa andalibi 3.jpg" alt="">
-                    </div>
-                    <div class="span3", style="display: none;">
-                        <img class="responsive-img" src="_content/backgrounds/vafa andalibi 2.jpg" alt="">
+                        <img class="responsive-img" src="_content/backgrounds/andalibi.jpg" alt="Vafa Andalibi">
                     </div>
                     <div class="span3">
                         <ul class="personal-details">
                             <li>
-                                Email:
-                                <a href="mailto:vafa [at] andalibi [dot] me"><span style="color: #2A94C2">vafa [at]
-                                        andalibi
-                                        [dot] me</span></a>
+                                Email:<br>
+                                <a href="#contact" class="obf-email" data-u="vafa" data-d="andalibi.me"><span style="color: #2A94C2">vafa [at] andalibi [dot] me</span></a>
                             </li>
-                            <li>Current Research Interests: <br><span style="font-size: 12px" align="justify"> Applied
-                                    Machine Learning in Security & Privacy </br></span> </li>
+                            <li>
+                                Focus Areas:<br>
+                                <span style="font-size: 13px; line-height: 1.5; display: inline-block; margin-top: 4px;">
+                                    Agentic &amp; Adversarial AI for Security, Large-Scale Malware &amp; Code Analysis, Edge/IoT &amp; Hardware Security
+                                </span>
+                            </li>
+                            <li>
+                                Profiles:
+                                <div class="profile-links">
+                                    <a href="https://scholar.google.com/citations?user=v7wusOcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+                                    <a href="https://github.com/Vafa-Andalibi" target="_blank" rel="noopener">GitHub</a>
+                                    <a href="https://www.linkedin.com/in/vafa-andalibi/" target="_blank" rel="noopener">LinkedIn</a>
+                                    <a href="https://orcid.org/0000-0003-1517-3185" target="_blank" rel="noopener">ORCID</a>
+                                </div>
+                            </li>
                         </ul>
                     </div>
                     <div class="span6">
                         <h3 class="text-uppercase">About me</h3>
-                        <p align="justify">People find me to be a creative, self-sufficient, and self-motivated team player in projects
-                            and research. With a background in computer engineering, a double-major master's degree in
-                            Communications Systems & Networks and Biomedical Engineering, and a Ph.D. focusing on Applied Machine Learning in Security and Privacy, 
-                            I see myself being an asset in software and system security projects and research. I am
-                            passionate about solving real-world security and privacy problems, and I try to put my
-                            diverse background to work for that purpose. </p>
+                        <p>I am a Senior Security Software Engineer at Google in New York, with a Ph.D. in Computer Science from Indiana University Bloomington and a double-major M.Sc. in Biomedical Engineering and Communication Systems &amp; Networks from Tampere University of Technology.</p>
+                        <p>At Google, I build autonomous agentic pentesting and vulnerability triage systems, large-scale code indexing infrastructure, and real-time ML malware defenses protecting billions of Android devices, and contribute to federated security engineering on Google Distributed Cloud. Outside Google, I stay active in peer-reviewed research on resilient edge/IoT systems and hardware security, review for <em>IEEE Micro</em>, and previously taught <em>Application Security</em> as an Adjunct Professor at NYU Tandon.</p>
                     </div>
                 </div>
             </div>
 
+            <!-- /// EXPERIENCE //////// -->
+            <div id="work-experience">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Background</span></p>
+                            <h1>Experience</h1>
+                        </div>
+                    </div>
+                </div>
 
-            <a name="experience">
-                <div id="work-experience">
-            </a>
-            <div class="row">
-                <div class="span12 text-center">
-                    <div class="headline">
-                        <p><span>My Background</span></p>
-                        <h1>Experience</h1>
+                <!-- Google -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2022</span> - <span>Present</span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/google.png" alt="Google" title="Google"></h3>
+                            <p>Senior Security Software Engineer</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>Started as a Software Engineer on Android Security and Privacy and promoted to Senior Security Software Engineer in late 2024.</p>
+                            <ul>
+                                <li>Architected autonomous agentic penetration-testing and auditable vulnerability triage systems with sandboxed exploit validation across internal services.</li>
+                                <li>Part of the federated security team for Google Distributed Cloud (GDC), conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting across multiple cloud layers.</li>
+                                <li>Engineered large-scale distributed code indexing infrastructure for high-throughput ML inference, and deployed real-time ML malware detection and risk-based review systems protecting 3B+ Android devices on Google Play (2025 Google Spot Bonus).</li>
+                                <li>Served as Hardware Section Lead for Google CTF 2022 (2022 Google Spot Bonus).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NYU -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2022<small>Fall</small></span></h1>
+                            <h3><img class="org-logo org-logo-wide" src="_layout/images/experience_icons/nyu.png" alt="New York University" title="New York University"></h3>
+                            <p>Adjunct Professor</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>Taught cross-listed graduate and undergraduate <em>Application Security</em> (CS-GY 9163 / CS-UY 4753) at New York University's <a href="https://engineering.nyu.edu/" target="_blank" rel="noopener">Tandon School of Engineering</a>. Designed the syllabus, six hands-on technical labs, automated grading suites, and midterm exam, and supervised course assistants.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coinbase -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2020<small>Summer</small></span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/coinbase.png" alt="Coinbase" title="Coinbase"></h3>
+                            <p>Security Software Engineer Intern<br>(Product Security)</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <ul>
+                                <li>Improved the integration of security scanners (Brakeman, Bandit, BundleAudit, Gosec) in security orchestration tools (Salus, Clair), along with automated Jira ticket creation from scanner reports.</li>
+                                <li>Designed and implemented a serverless Vulnerability Inventory service using Go, AWS Lambda, DynamoDB, and a Datadog dashboard.</li>
+                                <li>Implemented an AWS Lambda service to automate threat-intelligence workflows via Tines.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cisco -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2019<small>Summer</small></span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/cisco.png" alt="Cisco Systems" title="Cisco Systems"></h3>
+                            <p>Software Engineer Intern</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>Supervised by <a href="https://datatracker.ietf.org/person/Eliot%20Lear" target="_blank" rel="noopener">Eliot Lear</a> (author of <a href="https://datatracker.ietf.org/doc/rfc8520/" target="_blank" rel="noopener">IETF RFC 8520</a>), I built the open-source <strong>MUD-Visualizer</strong> tool to validate, detect conflicts in, and visualize Manufacturer Usage Description (MUD) policies for IoT devices.</p>
+                            <ul>
+                                <li>Accepted at <a href="https://www.blackhat.com/us-20/arsenal/schedule/index.html#mud-visualizer-21053" target="_blank" rel="noopener">Black Hat USA Arsenal 2020</a> and added to the <a href="https://github.com/iot-onboarding/mud-visualizer" target="_blank" rel="noopener">IoT-Onboarding GitHub organization</a>.</li>
+                                <li>Demonstrated to NIST NCCoE and MITRE engineers, listed on NCCoE's MUD tools page, and forked by NIST (<code>NIST-MUD</code>) and CIRA Labs.</li>
+                            </ul>
+                            <p>An online version of MUD-Visualizer is hosted at <a href="https://mudmaker.org" target="_blank" rel="noopener">mudmaker.org</a>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indiana University -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2017</span> - <span>2022</span></h1>
+                            <h3><img class="org-logo org-logo-wide" src="_layout/images/experience_icons/iub.png" alt="Indiana University Bloomington" title="Indiana University Bloomington"></h3>
+                            <p>Ph.D. Researcher &amp; Instructor</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>During my Ph.D. at Indiana University Bloomington, I conducted systems and ML security research while teaching and mentoring students across security and computer engineering courses:</p>
+                            <ul>
+                                <li>Conducted research on IoT network micro-segmentation (RFC 8520 MUD), localized BGP hijack detection, browser anti-fingerprinting, software supply-chain transparency, and deep learning for stripped IoT firmware analysis.</li>
+                                <li>Ph.D. Research Mentor for <strong>UROC@Luddy</strong> (Office of Diversity &amp; Inclusion) for five consecutive semesters (Fall 2018 – Fall 2020).</li>
+                                <li>Co-instructor for <em>Cyber-Defense Competition</em> (CSCI-B 649 / INFO-I 590, 2019).</li>
+                                <li>Associate Instructor across seven courses: <em>Mathematics of Cybersecurity</em>, <em>System &amp; Protocol Security and Information Assurance</em>, <em>Economics of Security</em>, <em>Computer Systems Engineering</em>, <em>Computer Structures</em>, <em>Advanced Operating Systems</em>, and <em>Python Programming</em>.</li>
+                                <li>Online course designer for <em>Data Processing OnRamp</em>.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- University of Helsinki -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2016</span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/uh.png" alt="University of Helsinki" title="University of Helsinki"></h3>
+                            <p>Research Assistant</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>As a member of the Visual Neuroscience group at Helsinki University Central Hospital, I designed and implemented the open-source cortical simulation framework <strong>CxSystem</strong> and its successor <strong>CxSystem2</strong> in Python, C++, and GPU on top of Brian2. CxSystem2 received an <a href="https://www.humanbrainproject.eu/en/about/overview/" target="_blank" rel="noopener">EU Human Brain Project (HBP)</a> Infrastructure Voucher and is available on <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tampere University of Technology -->
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2014</span> - <span>2015</span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/tut.png" alt="Tampere University of Technology" title="Tampere University of Technology"></h3>
+                            <p>Research Assistant</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Overview</h3>
+                            <p>Worked in the Department of Pervasive Computing under Academy of Finland funding on modeling realistic neuronal activity in multi-electrode array (MEA) plates for simulated bio-integrated sensor networks. Implemented GPU-accelerated effective connectivity analysis (Cox method) in MATLAB and CUDA/PyCUDA, built an MEA-plate simulator (SiMEA), and evaluated regression models for consumer activity trackers.</p>
+                        </div>
                     </div>
                 </div>
             </div>
-            <!------------ first job ----------->
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2022
-                            </span> -
-                            <span>
-                                Present
-                            </span>
-                        </h1>
-                        <h3 align="left"><img src="_layout/images/experience_icons/google.png" title="Google"
-                                width=100vh></h3>
-                        <p align="left">
-                            Security Software Engineer
+
+            <!-- /// SKILLS //////// -->
+            <div id="skills">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Skills</span></p>
+                            <h1>Project to Skill Mapping</h1>
+                        </div>
+                        <p class="skill-hint">Hover to highlight connections. Click or tap any project or skill for details.</p>
+                    </div>
+                </div>
+                <div class="skill-wheel-wrapper">
+                    <svg id="skill_svg" role="img" aria-label="Interactive Project to Skill Chord Diagram"></svg>
+                    <div id="skill-detail-card" aria-live="polite"></div>
+                </div>
+            </div>
+
+            <!-- /// EDUCATION //////// -->
+            <div id="education">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Education</span></p>
+                            <h1>Education</h1>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2022</span></h1>
+                            <h3><img class="org-logo org-logo-wide" src="_layout/images/experience_icons/iub.png" alt="Indiana University Bloomington" title="Indiana University Bloomington"></h3>
+                            <p>Computer Science</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Doctor of Philosophy</h3>
+                            <p>Advised by <a href="http://ljean.com/index.php" target="_blank" rel="noopener">Prof. L. Jean Camp</a> and <a href="https://luddy.indiana.edu/contact/profile/?Martin_Swany" target="_blank" rel="noopener">Prof. Martin Swany</a>. My dissertation, <em>Leveraging Machine Learning for End-User Security and Privacy Protection</em>, focused on strengthening security and privacy defenses across the network stack: human-centered browser anti-fingerprinting at the application layer, IETF RFC 8520 MUD network micro-segmentation for IoT and Fog networks at the network layer, and deep learning for reverse engineering stripped IoT firmware binaries close to the hardware layer.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2016</span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/tut.png" alt="Tampere University of Technology" title="Tampere University of Technology"></h3>
+                            <p>Biomedical Engineering &amp; Communication Systems and Networks</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Master of Science (Double Major)</h3>
+                            <p>Completed a double-major M.Sc. at Tampere University of Technology (now Tampere University), Finland, combining Biomedical Engineering (medical instrumentation) and Information Technology (communication systems and networks). Alongside my thesis on modeling neuronal activity in MEA plates, I worked on GPU/parallel computing, computational neuroscience, signal processing, and systems modeling.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span3">
+                        <div class="cv-section-title">
+                            <h1><span>2012</span></h1>
+                            <h3><img class="org-logo" src="_layout/images/experience_icons/iust.png" alt="Iran University of Science and Technology" title="Iran University of Science and Technology"></h3>
+                            <p>Computer Engineering (Hardware)</p>
+                        </div>
+                    </div>
+                    <div class="span9">
+                        <div class="cv-item">
+                            <h3 class="text-uppercase">Bachelor of Science</h3>
+                            <p>Earned a B.Sc. in Computer Engineering with a concentration in computer hardware from Iran University of Science and Technology (IUST) in Tehran, Iran. Worked on network traffic analysis and modeling as well as image processing before continuing to graduate studies combining computer science and healthcare engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- /// PUBLICATIONS //////// -->
+            <div id="publications">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Research History</span></p>
+                            <h1>Publications</h1>
+                        </div>
+                        <p class="pub-scholar-bar">
+                            Full citation record on <a href="https://scholar.google.com/citations?user=v7wusOcAAAAJ" target="_blank" rel="noopener">Google Scholar</a> &middot; <a href="https://orcid.org/0000-0003-1517-3185" target="_blank" rel="noopener">ORCID</a>
                         </p>
                     </div>
                 </div>
+                <div id="conference-papers" class="row cv-section"></div>
+            </div>
 
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        I'm part of the Android Security and Privacy team.
+            <!-- /// HONORS & AWARDS //////// -->
+            <div id="honors">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Achievements</span></p>
+                            <h1>Honors and Awards</h1>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">IEEE Micro Reviewer Certificate (2025)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p>Awarded the 2025 IEEE Computer Society Reviewer Certificate for peer reviewing in <em>IEEE Micro</em> (Special Issue on AI for Hardware and Hardware for AI, 2025–2026, Web of Science ResearcherID <code>OIU-1419-2025</code>).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">Google Spot Bonuses (2022, 2025)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p>Received two Google Spot Bonuses for scaling Android malware review systems (2025) and serving as Hardware Section Lead for Google CTF (2022).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">HICSS-55 Best Paper Nominee (2022)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p><a href="http://hdl.handle.net/10125/80257" target="_blank" rel="noopener">Criteria and Analysis for Human-Centered Browser Fingerprinting Countermeasures</a> was nominated for the Best Paper Award in the Software Technology track at HICSS-55.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">1st Place, SANS BootUp CTF &amp; GIAC Advisory Board</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p>Placed 1st in the SANS BootUp CTF at Black Hat USA 2021. Member of the invitation-only GIAC/SANS Advisory Board (2022–Present) and holder of five GIAC certifications (Adversarial AI, GMLE, GXPN, GASF, GREM).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">Black Hat USA Arsenal &amp; EU HBP Voucher (2020)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p>Selected to present <em>MUD-Visualizer</em> at Black Hat USA 2020 Arsenal (forked by NIST and CIRA Labs), and awarded an EU Human Brain Project Infrastructure Voucher for <code>CxSystem2</code>.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">1st Place, HackIN Hackathon (2019)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p>Ranked 1st out of 20+ teams in the HackIN Reverse Engineering Hackathon in Indianapolis (Booz Allen Hamilton &amp; IN3) and won the $4,000 first prize.</p>
+                            <img class="honors-img" src="_layout/images/experience_icons/hackin.jpg" alt="HackIN 2019 First Place">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row cv-section">
+                    <div class="span4">
+                        <div class="cv-section-title">
+                            <h1><span style="font-size:18px">IEEE EMBS Student Paper Open Finalist (2016)</span></h1>
+                        </div>
+                    </div>
+                    <div class="span8">
+                        <div class="cv-item">
+                            <p><em>SiMEA: A Framework for Simulating Neurons on Multi-Electrode Array</em> was selected as an Open Finalist in the Student Paper Competition at the 38th Annual International Conference of the IEEE EMBC.</p>
+                        </div>
                     </div>
                 </div>
             </div>
 
-          <!------------ first job ----------->
-          <div class="row cv-section">
-            <div class="span3">
-                <div class="cv-section-title">
-                    <h1>
-                        <span>
-                            2022
-                        </span> -
-                        <span>
-                            Present
-                        </span>
-                    </h1>
-                    <h3 align="left"><img src="_layout/images/experience_icons/nyu.png" title="New York University"
-                            width=200vh></h3>
-                    <p align="left">
-                        Adjunct Professor
-                    </p>
-                </div>
-            </div>
-
-            <div class="span9">
-                <div class="cv-item">
-                    <h3 class="text-uppercase">Job Description</h3>
-                    I teach Application Security at New York University's <a href="https://engineering.nyu.edu/">Tandon School of Engineering</a>.
-                </div>
-            </div>
-        </div>
-
-            <!------------ first job ----------->
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2020
-                                <small>Summer</small>
-                            </span>
-                            <span>
-
-                            </span>
-                        </h1>
-                        <h3 align=" left"><img src="_layout/images/experience_icons/coinbase.png" title="Coinbase"
-                                width=100vh></h3>
-                        <p align=" left">
-                            Software Engineer Intern <br> (Product Security)
-                        </p>
+            <!-- /// HOBBIES & INTERESTS //////// -->
+            <div id="portfolio">
+                <div class="row">
+                    <div class="span12 text-center">
+                        <div class="headline">
+                            <p><span>My Hobbies &amp;</span></p>
+                            <h1>Interests</h1>
+                        </div>
                     </div>
                 </div>
-
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        <ul>
-                            <li>Improving the integration of security scanners, e.g., Brakeman, Bandit, BundleAudi,
-                                Gosec, in security orchestration tools, e.g., Salus, Clair, as well as automatic ticket
-                                creation in Jira based on their reports.</li>
-                            <li>Designing and implementing a new service called vulnerability inventory for
-                                vulnerability management and analysis implemented using AWS Lambda and DynamoDB with a
-                                Datadog dashboard.</li>
-                            <li>Implementing a Lambda service for automating security tasks via Tines (threat
-                                intelligence team).</li>
+                <div class="row">
+                    <div class="span12">
+                        <ul class="interests-list">
+                            <li>
+                                <p><i class="ifc-music"></i> Music</p>
+                                <div class="interest-details">
+                                    <i class="ifc-music"></i>
+                                    <strong>Music</strong>
+                                    <p>Music is a lifelong interest. I occasionally compose and arrange music and play four instruments: Piano, Tar, Setar, and Tonbak. I was also a member of Teekkarikuoro, the engineering student choir in Tampere, and enjoy classical, jazz, and traditional Iranian music.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-bookmark"></i> Reading</p>
+                                <div class="interest-details">
+                                    <i class="ifc-bookmark"></i>
+                                    <strong>Papers &amp; Articles</strong>
+                                    <p>I follow security and systems venues such as IEEE S&amp;P, USENIX Security, ACM CCS, IEEE TIFS, and IEEE Micro, alongside technical reporting in MIT Technology Review and Wired.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-code"></i> Coding</p>
+                                <div class="interest-details">
+                                    <i class="ifc-code"></i>
+                                    <strong>Programming</strong>
+                                    <p>I enjoy building real systems and prototypes across languages. Research is most rewarding to me when ideas turn into working, testable software.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-smartphone_tablet"></i> Hardware</p>
+                                <div class="interest-details">
+                                    <i class="ifc-smartphone_tablet"></i>
+                                    <strong>Hardware &amp; Gadgets</strong>
+                                    <p>I enjoy experimenting with embedded boards and development hardware, from Raspberry Pi clusters to microcontrollers and hardware security tooling.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-sea_waves"></i> Sports</p>
+                                <div class="interest-details">
+                                    <i class="ifc-sea_waves"></i>
+                                    <strong>Sports</strong>
+                                    <p>Jogging, volleyball, and swimming help keep me grounded. Staying consistent with physical training is one of the best ways to keep a clear head.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-radio_tower"></i> Podcasts</p>
+                                <div class="interest-details">
+                                    <i class="ifc-radio_tower"></i>
+                                    <strong>Podcasts</strong>
+                                    <p>I listen to security, engineering, and science podcasts during commutes and downtime.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-north_direction"></i> Mentoring</p>
+                                <div class="interest-details">
+                                    <i class="ifc-north_direction"></i>
+                                    <strong>Mentoring</strong>
+                                    <p>I volunteered as a tutor for incoming exchange students at TUT and later mentored undergraduate and graduate research students at Indiana University and UMD.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p><i class="ifc-slr_large_lens"></i> Photography</p>
+                                <div class="interest-details">
+                                    <i class="ifc-slr_large_lens"></i>
+                                    <strong>Photography</strong>
+                                    <p>Photography is one of my favorite hobbies. It sharpens how I notice details and framing, and I hold an official photography certificate from the Iranian Ministry of Culture.</p>
+                                </div>
+                            </li>
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <!------------ first job ----------->
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2019
-                                <small>Summer</small>
-                            </span>
-                            <span>
-
-                            </span>
-                        </h1>
-                        <h3 align=" left"><img src="_layout/images/experience_icons/cisco.png" title="Cisco Systems"
-                                width=100vh></h3>
-                        <p align=" left">
-                            Software Engineer Intern
-                        </p>
-                    </div>
-                </div>
-
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        <p align="justify">
-                            In summer 2019, I was a Software Engineering Intern at Cisco under supervision of <a
-                                href="https://datatracker.ietf.org/person/Eliot%20Lear">Eliot Lear</a> and I worked on
-                            developing the MUD-Visualizer (open source) tool to
-                            facilitate deployment of <a href="https://datatracker.ietf.org/doc/rfc8520/">Manufacturer
-                                Usage Description (MUD)</a> standard for protecting IoT devices
-                        </p>
-                        <ul>
-                            <li> MUD-Visualizer was accepted in <a
-                                    href="https://www.blackhat.com/us-20/arsenal/schedule/index.html#mud-visualizer-21053">BlackHat
-                                    USA Arsenal 2020</a></li>
-                            <li> MUD-Visualizer was added to <a
-                                    href="https://github.com/iot-onboarding/mud-visualizer">IoT-Onboarding organization
-                                    in GitHub</a> (A cross-organizational effort to improve IoT onboarding experience)
-                            </li>
-                        </ul>
-                        <p align="justify">
-                            An online version of the MUD-Visualizer is available at <a
-                                href="http://mudmaker.org">www.mudmaker.org</a>.
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <!------------ first job ----------->
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2017
-                            </span> -
-                            <span>
-                                2021
-                            </span>
-                        </h1>
-                        <h3 align=" left"><img src="_layout/images/experience_icons/iub.png"
-                                title="Indiana University Bloomington" width=200vh></h3>
-                        <p align=" left">
-                            Associate Instructor
-                        </p>
-                    </div>
-                </div>
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        <p align="justify">
-                            During my Ph.D. at Indiana University Bloomington, I mainly worked as either Associate
-                            Instructor, Co-Instructor, Research Assistant, or Course Designer. A summary of my
-                            responsibilities was as follows:
-                            <li>
-                                Co-instructor of Cyber-Defense Competition course.
-                            </li>
-                            <li> Associate instructor of Mathematics of Cyber Security, System & Protocol Security and
-                                Information Assurance, Economics of
-                                Security, Computer Systems Engineering, Advanced Operating System, and Python
-                                Programming
-                                courses.</li>
-                            <li>
-                                Conducting research on leveraging machine learning for end-user security and privacy
-                                protection.
-                            </li>
-                            <li>
-                                Data Processing OnRamp online course designer.
-                            </li>
-                        </p>
-                        <p align="justify">
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <!------------ second job ----------->
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2016
-                            </span>
-                            <span>
-
-                            </span>
-                        </h1>
-                        <h3 align=" left"><img src="_layout/images/experience_icons/uh.png"
-                                title="University of Helsinki" width=150vh></h3>
-                        <p align=" left">
-                            Research Assistant
-                        </p>
-                    </div>
-                </div>
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        <p align="justify">
-                            As a member of the Visual Neuroscience group in Helsinki University Central Hospital, I
-                            designed and implementated a computational neuroscience simulator, namely CxSystem (and its
-                            successor CxSystem2). CxSystem2 has won the infrastructure voucher of
-                            <a href="https://www.humanbrainproject.eu/en/about/overview/">Human Brain Project (HBP)</a>
-                            which is the largest scientific project ever funded by the European Union. CxSystem and
-                            CxSystem2 are open source and available on
-                            <a href="https://github.com/VisualNeuroscience-UH/CxSystem2">GitHub</a>.
-                        </p>
-                        <p align="justify">
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row cv-section">
-                <div class="span3">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span>
-                                2014
-                            </span> -
-                            <span>
-                                2015
-                            </span>
-                        </h1>
-                        <h3 align=" left"><img src="_layout/images/experience_icons/tut.png"
-                                title="Tampere University of Technology" width=150vh></h3>
-                        <p align=" left">
-                            Research Assistant
-                        </p>
-                    </div>
-                </div>
-                <div class="span9">
-                    <div class="cv-item">
-                        <h3 class="text-uppercase">Job Description</h3>
-                        <p align="justify">
-                            I started to work on my master thesis in department of Pervasive Computing. The goal of my
-                            master thesis was to design and implement a realistic model of neuronal activity in MEA
-                            plates in order to create a simulated bio-integrated wireless sensor network.
-                            In another part, functional connectivity analysis of the neuronal networks were implemented
-                            both in MATLAB and CUDA (PyCUDA) and the performance improvement was evaluated. We developed
-                            a MEA-plate simulator and used spiking neuronal
-                            networks for simple pattern recognition tasks. (Funded by Academy of Finland)
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-
-
-        <!-- end #education -->
-        <a name="my_skills" id="just-before-skills">
-            <div id="skills" align="center">
-        </a>
-        <div class="row">
-            <div class="span12 text-center">
-                <div class="headline">
-                    <p><span> My Skills </span></p>
-                    <h1>Project to Skill Mapping</h1>
-                </div>
-            </div>
-
-        </div>
-        <svg id="skill_svg"></svg>
-    </div>
-    <!---------------------------------------------------------------------------->
-
-
-    <a name="education">
-        <div id="education">
-    </a>
-    <div class="row">
-        <div class="span12 text-center">
-            <div class="headline">
-                <p><span>My Education</span></p>
-                <h1>Education</h1>
-            </div>
-        </div>
-    </div>
-    <div class="row cv-section">
-        <div class="span3">
-            <div class="cv-section-title">
-                <h3 align=" left"><img src="_layout/images/experience_icons/iub.png"
-                        title="Indiana University Bloomington" width=200vh></h3>
-                <p align="left">Computer Science</p>
-            </div>
-        </div>
-        <div class="span9">
-            <div class="cv-item">
-                <h3 class="text-uppercase">Doctor of Philosophy</h3>
-                <p align="justify">
-
-                        Under the supervision of <a href="http://ljean.com/index.php">Prof. Jean Camp</a> and <a
-                            href="https://luddy.indiana.edu/contact/profile/?Martin_Swany">Prof. Martin Swany</a>, my
-                        research focused on leveraging machine learning for end-user security and privacy
-                        protection. This was achieved by strenghening the security and privacy defenses over the
-                        network stack: in application layer I worked on applying
-                        machine learning to build a human-centered anti-fingerprinting defense. In mid-layers I
-                        work on the MUD standard for protecting IoT devices through network-microsegmentation.,
-                        and close to physical layer, I worked on deep learning applications in binary analysis
-                        for facilitating reverse engineering of stripped IoT firmware binaries.
-
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- PHD FINISHED -->
-    <div class="row cv-section">
-        <div class="span3">
-            <div class="cv-section-title">
-
-                <h3 align=" left"><img src="_layout/images/experience_icons/tut.png"
-                        title="Tampere University of Technology" width=150vh></h3>
-                <p align="left">Biomedical Engineering & Communication Systems and Networks</p>
-                <!-- <h3>4.53/5.0 GPA</h3>-->
-            </div>
-        </div>
-        <div class="span9">
-            <div class="cv-item">
-                <h3 class="text-uppercase">Master of Science</h3>
-                <p align="justify">I started my master studies at Tampere University of Technology (TUT), Finland,
-                    studying Biomedical Engineering. In the second year of my master, I changed my degree type to a
-                    double major degree: biomedical engineering with a
-                    focus area on medical instrumentation and Information Technology with a focus area on Communication
-                    systems and networks. During my master studies, I also had extracurricular research in parallel
-                    computing, computational neuroscience,
-                    bioinformatics, and systems modelling. <br>
-                </p>
-            </div>
-        </div>
-    </div>
-    <div class="row cv-section">
-        <div class="span3">
-            <div class="cv-section-title">
-                <h3 align="left"><img src="_layout/images/experience_icons/iust.png"
-                        title="Iran University of Science and Technology" width=180vh></h3>
-                <p align=" left">Computer Engineering</p>
-            </div>
-        </div>
-        <div class="span9">
-            <div class="cv-item">
-                <h3 class="text-uppercase">Bachelor of Science</h3>
-                <p align="justify">I received my bachelor's degree in Computer Engineering with a major in computer
-                    hardware from Iran University of Science and Technology (IUST) in Tehran, Iran. During my bachelor I
-                    became involved in network traffic analysis and
-                    modelling as well as basic image processing. In the final year of my bachelor, I decided to continue
-                    my studies to master's level in an interdisciplinary field combining computer science and biomedical
-                    engineering to apply
-                    my knowledge of compute science in health-care. </p>
-            </div>
-        </div>
-    </div>
-    </div>
-
-
-
-
-
-    <a name="publications">
-        <div id="publications">
-    </a>
-    <div class="row">
-        <div class="span12 text-center">
-            <div class="headline">
-                <p><span>My Research History</span></p>
-                <h1>Publications</h1>
-            </div>
-        </div>
-    </div>
-    <!-- <div id="journal-papers" class="row cv-section">
-                <div class="span3 text-left">
-                    <div class="cv-section-title">
-                        <h1>
-                            <span style="font-size:25px">Journal Articles</span>
-                        </h1>
-                    </div>
-                </div>
-            </div> -->
-    <div id="conference-papers" class="row cv-section">
-        <div class="span3 text-center">
-            <div class="cv-section-title">
-                <!-- <h1>
-                            <span style="font-size:22px">Conference Articles</span>
-                        </h1> -->
-            </div>
-        </div>
-    </div>
-    </div>
-    <!-- end #Publications -->
-
-
-    <!---------------------------------------------------------------------------->
-    <a name="honors">
-        <div id="honors">
-    </a>
-    <div class="row">
-        <div class="span12 text-center">
-            <div class="headline">
-                <p><span>My Achievements</span></p>
-                <h1>Honors and Awards</h1>
-            </div>
-        </div>
-    </div>
-    <div class="row cv-section">
-        <!-- Starting Journal Article section  -->
-        <div class="span4 text-left">
-            <div class="cv-section-title">
-                <h1>
-                    <span style="font-size:18px">HICSS Best Paper Award Nominee</span>
-                </h1>
-            </div>
-        </div>
-        <div class="span9">
-            <h2>
-                <p style="font-size:14px;text-align: justify;">
-                    <a href="http://hdl.handle.net/10125/80257">Our paper</a> was nominated for best paper award in the Software Technology track. 
-                </p>
-            </h2>
-        </div>
-    </div>
-
-    <div class="row cv-section">
-        <!-- Starting Journal Article section  -->
-        <div class="span4 text-left">
-            <div class="cv-section-title">
-                <h1>
-                    <span style="font-size:18px">Winning HackIN Competition</span>
-                </h1>
-            </div>
-        </div>
-        <div class="span9">
-            <h2>
-                <p style="font-size:14px;text-align: justify;">
-                    We were ranked first in the HackIN Reverse Engineering Hackathon in Indianapolis and won the $4000
-                    prize
-                </p>
-                <img src="_layout/images/experience_icons/hackin.jpg" width=80%;>
-            </h2>
-        </div>
-    </div>
-    <div class="row cv-section">
-        <!-- Starting Journal Article section  -->
-        <div class="span4 text-left">
-            <div class="cv-section-title">
-                <h1>
-                    <span style="font-size:18px">EMBS Open Finalist</span>
-                </h1>
-            </div>
-        </div>
-        <div class="span12">
-            <h2>
-                <p style="font-size:14px;text-align: justify;">
-                    My paper "SiMEA: a Framework for simulating neurons on Multi-Electrode Array" selected as a finalist
-                    of the Student Paper Competition (SPC) in The 38th Annual International Conference of the IEEE
-                    Engineering in Medicine and Biology Society (EMBC'16),
-                    Florida, USA.
-                </p>
-            </h2>
-        </div>
-    </div>
-    <!-- End Journal Article section  -->
-    <div class="row cv-section">
-        <!-- Starting conference Article section  -->
-        <div class="span4 text-center">
-            <div class="cv-section-title">
-                <h1>
-                    <span style="font-size:18px">Demola Tampere Best Project Award</span>
-                </h1>
-            </div>
-        </div>
-        <div class="span12">
-            <h2>
-                <p style="font-size:14px;text-align: justify;">
-                    Our project won the best project award and Intel, as our project partner, licensed our product based
-                    on our prototype.
-                </p>
-            </h2>
-        </div>
-    </div>
-    <!-- End Other Article section  -->
-    </div>
-    <!---------------------------------------------------------------------------->
-
-    <a name="my_interests"> </a>
-    <div id="portfolio">
-        <div class="row">
-            <div class="span12 text-center">
-                <div class="headline">
-                    <p><span>My Hobbies &amp; </span></p>
-                    <h1>Interests</h1>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div class="span12">
-                <ul class="interests-list fixed">
-                    <li>
-                        <p>
-                            <i class="ifc-music"></i> Music
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-music"></i>
-                            <strong>Music</strong>
-                            <p align="justify">Music is my lifelong interest. I compose and arrange music from time to
-                                time and play four musical instruments: Piano, Tar, Setar and Tonbak. I am also member
-                                of Teekkarikuoro, i.e. choir group of engineering students
-                                of Tampere. I love classical, Jazz and Traditional Iranian music. </p>
+            <!-- /// CONTACT //////// -->
+            <div class="parallax" id="contact" style="background-image:url(_content/backgrounds/1920x2000.jpg);">
+                <div class="parallax-content" style="padding: 110px 0 40px 0;">
+                    <div class="parallax-overlay" style="background-image:url(_content/backgrounds/pattern.png);"></div>
+                    <div class="parallax-content-inner">
+                        <div class="row">
+                            <div class="span12 text-center">
+                                <div class="headline">
+                                    <h1>Contact</h1>
+                                </div>
+                            </div>
                         </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-bookmark"></i> Articles
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-bookmark"></i>
-                            <strong>Journal Articles </strong>
-                            <p align="justify">I follow some journals and conferences related to my research areas of
-                                interest at my leisure, e.g. TIFS, EMBC and IMCS. On top of that, I read recommended
-                                online articles published in scientific magazine such as Technology
-                                Review and Wired. </p>
+                        <div class="row">
+                            <div class="span5">
+                                <h2 class="text-uppercase">Get in touch</h2>
+                                <p>Questions about my research, engineering work, or open-source tools? Feel free to reach out by email or connect on any of the profiles listed here.</p>
+                                <br>
+                                <h2 class="text-uppercase">Email</h2>
+                                <ul class="contact-info">
+                                    <li>
+                                        <i class="ifc-message"></i>
+                                        <a href="#contact" class="obf-email" data-u="vafa" data-d="andalibi.me">vafa [at] andalibi [dot] me</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="span7">
+                                <h2 class="text-uppercase">Links &amp; Profiles</h2>
+                                <p>You can find my papers, open-source repositories, and updates below:</p>
+                                <div class="contact-links-grid">
+                                    <a href="#contact" class="contact-link-btn obf-email" data-u="vafa" data-d="andalibi.me">
+                                        <i class="fa fa-envelope"></i> Email Me
+                                    </a>
+                                    <a href="https://scholar.google.com/citations?user=v7wusOcAAAAJ" target="_blank" rel="noopener" class="contact-link-btn">
+                                        <i class="fa fa-book"></i> Google Scholar
+                                    </a>
+                                    <a href="https://github.com/Vafa-Andalibi" target="_blank" rel="noopener" class="contact-link-btn">
+                                        <i class="fa fa-github"></i> GitHub
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/vafa-andalibi/" target="_blank" rel="noopener" class="contact-link-btn">
+                                        <i class="fa fa-linkedin"></i> LinkedIn
+                                    </a>
+                                    <a href="https://orcid.org/0000-0003-1517-3185" target="_blank" rel="noopener" class="contact-link-btn">
+                                        <i class="fa fa-user"></i> ORCID
+                                    </a>
+                                    <a href="https://x.com/vafandal" target="_blank" rel="noopener" class="contact-link-btn">
+                                        <i class="fa fa-twitter"></i> X / Twitter
+                                    </a>
+                                </div>
+                            </div>
                         </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-code"></i> Coding
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-code"></i>
-                            <strong>Programming</strong>
-                            <p align="justify">I literally enjoy coding in any programming language. The research
-                                becomes more interesting when it intersects programming and that is when I will be
-                                engrossed in the research. </p>
+                    </div>
+                </div>
+                <div id="footer">
+                    <div class="row">
+                        <div class="span12">
+                            <p class="text-center last">Copyright &copy; 2026 Vafa Andalibi</p>
                         </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-smartphone_tablet"></i> Technology
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-smartphone_tablet"></i>
-                            <strong>Latest Gadgets</strong>
-                            <p align="justify">I am eager to learn about and work with new gadgets. It is of most
-                                interest to me when the gadget is meant for development or programming, e.g. Raspberry
-                                Pi mini computer. </p>
-                        </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-sea_waves"></i> Sports
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-sea_waves"></i>
-                            <strong>Sports</strong>
-                            <p align="justify">Doing sports, e.g. jogging, volleyball and swimming, is part of my
-                                interests. I believe disciplining oneself to do sport on a regular basis, although
-                                difficult, is the high-road to a healthy mind.</p>
-                        </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-radio_tower"></i> Podcast
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-radio_tower"></i>
-                            <strong>Podcast</strong>
-                            <p align="justify">Podcasts could be informative and brain-boosting, if selected wisely. I
-                                usually listen to my podcast collection at my dead times.</p>
-                        </div>
-
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-north_direction"></i> Tutoring
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-north_direction"></i>
-                            <strong>Tutoring </strong>
-                            <p align="justify">I was tutor of new exchange students in TUT. As long as I have time for
-                                it, I volunteer to help new coming students because it makes me happy that I am helping
-                                others. </p>
-                        </div>
-                    </li>
-                    <li>
-                        <p>
-                            <i class="ifc-slr_large_lens"></i> Photography
-                        </p>
-                        <div class="interest-details">
-                            <i class="ifc-slr_large_lens"></i>
-                            <strong>Photography</strong>
-                            <p align="justify">Photographing is among my absorbing hobbies. I firmly believe that it
-                                changes the way I see things and helps me to express my perspectives. I also have an
-                                official photography certificate from Iran ministry of culture.</p>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <a name="contact">
-        <div class="parallax" id="contact" style="background-image:url(_content/backgrounds/1920x2000.jpg);">
-    </a>
-    <div class="parallax-content" style="padding:1  10px 0;">
-        <div class="parallax-overlay" style="background-image:url(_content/backgrounds/pattern.png);"></div>
-        <div class="parallax-content-inner">
-            <div class="row">
-                <div class="span12 text-center">
-                    <div class="headline">
-                        <h1>Contact</h1>
                     </div>
                 </div>
             </div>
-            <div class="row">
-                <div class="span4">
-                    <h2 class="text-uppercase">Get in touch</h2>
-                    <p>If you have questions or just wanna say hello, please use this form to contact me :) </p>
-                    <br>
-                    <h2 class="text-uppercase">Email</h2>
-                    <ul class="contact-info">
-                        <li>
-                            <i class="ifc-message"></i>
-                            <a href="mailto:vafa [at] andalibi.me">vafa [at] andalibi.me<br></a>
-                        </li>
-                    </ul>
-                    <h2 class="text-uppercase">I'm also on social networks</h2>
-                    <div class="social-media fixed">
-                        <a href="https://twitter.com/vafandal?lang=en" target="_blank" class="twitter-icon social-icon">
-                            <i class="fa fa-twitter"></i>
-                        </a>
-                        <a href="https://fi.linkedin.com/pub/vafa-andalibi/83/645/a62" target="_blank"
-                            class="linkedin-icon social-icon">
-                            <i class="fa fa-linkedin"></i>
-                        </a>
-                    </div>
-                </div>
-                <!-- end .span4 -->
-                <div class="span8">
-                    <h2 class="text-uppercase">Send a message</h2>
-                    <form class="fixed" id="contact-form" name="contact-form" method="post"
-                        action="_layout/php/send.php">
-                        <fieldset>
-                            <div id="formstatus"></div>
-                            <input class="span8" id="name" type="text" name="name" value=""
-                                placeholder="enter your full name here">
-                            <input class="span8" id="email" type="text" name="email" value=""
-                                placeholder="your email address">
-                            <input class="span8" id="subject" type="text" name="subject" value="" placeholder="subject">
-                            <textarea class="span8" id="message" name="message" rows="7" cols="25"
-                                placeholder="message"></textarea>
-                            <input id="submit" type="submit" name="submit" value="Send!">
-                        </fieldset>
-                    </form>
-                </div>
-            </div>
         </div>
     </div>
-    <div id="footer">
-        <div class="row">
-            <div class="span12">
-                <p class="text-center last">Copyright &copy; 2019</p>
-            </div>
-        </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    <a id="back-to-top" href="#">
+
+    <a id="back-to-top" href="#" aria-label="Back to top">
         <i class="ifc-up4"></i>
     </a>
-    <script src="_layout/js/skillset_drawer.js"></script>
+    <a href="ctfblog/index.html" id="back-to-top2" title="CTF Blog">Check out my CTF blog!</a>
 
     <!-- /// jQuery ////////  -->
     <script src="_layout/js/jquery-2.1.0.min.js"></script>
@@ -917,7 +658,7 @@
     <!-- /// Isotope ////////  -->
     <script src="_layout/js/isotope/isotope.pkgd.min.js"></script>
     <script src="_layout/js/isotope/imagesloaded.pkgd.min.js"></script>
-    <!-- /// Parallax ////////  -->
+    <!-- /// Data & Parallax ////////  -->
     <script src="_layout/js/gmap/google_map_data.js"></script>
     <script src="_layout/js/parallax/jquery.parallax.min.js"></script>
     <!-- /// EasyPieChart ////////  -->
@@ -927,27 +668,16 @@
     <!-- /// Waypoints ////////  -->
     <script src="_layout/js/waypoints/waypoints.min.js"></script>
     <script src="_layout/js/waypoints/waypoints-sticky.min.js"></script>
-    <!-- /// Form validate ////////  -->
-    <script src="_layout/js/jqueryvalidate/jquery.validate.min.js"></script>
-    <!-- /// Form submit ////////  -->
-    <script src="_layout/js/jqueryform/jquery.form.min.js"></script>
-    <!-- /// gMap ////////  -->
-    <script src="https://maps.google.com/maps/api/js?sensor=false"></script>
-    <script src="_layout/js/gmap/jquery.gmap.min.js"></script>
-
     <!-- /// Scrollspy ////////  -->
     <script src="_layout/js/scrollspy/scrollspy.min.js"></script>
-    <script src="_layout/js/ctfblog.js"></script>
     <!-- /// Custom JS ////////  -->
     <script src="_layout/js/custom.js"></script>
-    <!-- /// bibtexparse ////////  -->
+    <!-- /// BibTeX Parser & Loader ////////  -->
     <script src="_layout/js/Parse.js"></script>
     <script src="_layout/js/biloader.js"></script>
-    <!-- d3 -->
+    <!-- /// D3 Skill Wheel ////////  -->
     <script src="https://d3js.org/d3.v3.js"></script>
     <script src="_layout/js/drawer_it.js"></script>
-    <a href="ctfblog/index.html" id="back-to-top2" title="Back to top">Check out my CTF blog!</a>
-    <div id="back-to-top3">Psst! Hover/Tap on the projects!</div>
 </body>
 
 </html>

@@ -20,16 +20,7 @@
 /* ==========================================================================
    #Base Grid
    ========================================================================== */
-#portfolio > div:nth-child(2) {width:790px}
-#portfolio > div:nth-child(2) > div > ul > li > div {width:200px}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(1) > div {margin-top:-70px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(2) > div {margin-top:-60px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(3) > div {margin-top:-60px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(4) > div {margin-top:-60px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(5) > div {margin-top:-60px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(6) > div {margin-top:-40px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(7) > div {margin-top:-50px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(8) > div {margin-top:-70px;}
+/* Responsive base grid */
 	.row { 
 		position: relative; 
 		width: 940px; 
@@ -135,18 +126,18 @@
 	.span12:first-child { margin-left: 0; }
  
  .parallax.full-screen .parallax-content-inner .row {
-	 	margin-top : -130px; 	
-    background-image:url(../../_content/backgrounds/black.jpg);
-    opacity: 0.80;
-	background-size: 65% 50%; 
-/*	background-size: 50vw 20vh;*/
-    background-repeat: no-repeat;
-    background-position: center;	 
+ 	background: none;
  }
- #header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div {background-size:580px 180px;}
- .parallax.full-screen .parallax-content-inner .row  .headline {
-	 margin-top:120px
-	 
+ .parallax.full-screen .parallax-content-inner .hero-card {
+ 	display: inline-block;
+ 	max-width: 92%;
+ 	padding: 26px 40px;
+ 	background-color: rgba(0, 0, 0, 0.74);
+ 	border-radius: 4px;
+ 	box-sizing: border-box;
+ }
+ .parallax.full-screen .parallax-content-inner .row .headline {
+ 	margin: 0;
  }
  
 	.visible-phone { display: none !important; }
@@ -222,10 +213,6 @@
 			width: 1070px; 
 			margin-left: 30px; 
 		}
-		.parallax.full-screen .parallax-content-inner .row {
-	background-size: 50% 50%; 
-
- }
 		.span12 { 
 			width: 1170px;
 			margin-left: 30px; 
@@ -238,9 +225,6 @@
    ========================================================================== */
 
 	@media (min-width: 768px) and (max-width: 979px) {
-		#portfolio > div:nth-child(2) > div {width: 500px;}
-		#portfolio > div:nth-child(2) {width: 380px;}
-		
 	#references > div > div.parallax-content-inner > div:nth-child(2) > div > div > div > div.bx-viewport > ul > li:nth-child(1) > div > div.span3.text-center > div > h2 {font-size:20px;}
 	#references > div > div.parallax-content-inner > div:nth-child(2) > div > div > div > div.bx-viewport > ul > li:nth-child(3) > div > div.span3.text-center > div > h2 {font-size:20px;}
 	#references > div > div.parallax-content-inner > div:nth-child(2) > div > div > div > div.bx-viewport > ul > li:nth-child(5) > div > div.span3.text-center > div > h2 {font-size:17px;}
@@ -353,31 +337,16 @@
 					box-sizing: border-box;
 			margin-left: 0;
 		}
-		#header > div.parallax.full-screen > div > div.parallax-content-inner > div > div > div > h1 {font-size:30px;}
-		.parallax.full-screen .parallax-content-inner .row {background-size: 320px 180px}
-		#header > div.parallax.full-screen > div > div.parallax-content-inner > div > div > div > p > span {font-size: 12px;}
-	/*	#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div {
-		background-size :  480px 180px ; 
-}*/
-#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div {background-size:320px 180px;}
+		#header .headline h1 { font-size: 32px; line-height: 1.2; }
+		#header .subtitle-headline { font-size: 14px; }
+		.parallax.full-screen .parallax-content-inner .hero-card { padding: 20px 22px; }
 		.hidden-desktop { display: inherit !important; }
 		.visible-desktop { display: none !important; }
 		.visible-phone { display: inherit !important; }
 		.hidden-phone { display: none !important; }
-		#portfolio > div:nth-child(2) > div > ul > li > div {width :80vw;}
-		#portfolio > div:nth-child(2) > div > ul > li:nth-child(1) > div {margin-top:0;}
-			#portfolio > div:nth-child(2) > div > ul > li > div {width :80vw;}
-		#portfolio > div:nth-child(2) > div > ul > li:nth-child(1) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(2) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(3) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(4) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(5) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(6) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(7) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(8) > div {margin-top:0px;}
 	}
 	/* ==========================================================================
-   #Mobile (Portrait and Landscape )
+   #Mobile (Small Portrait)
    ========================================================================== */
 
 	@media (max-width: 353px)  {
@@ -405,27 +374,13 @@
 					box-sizing: border-box;
 			margin-left: 0;
 		}
-		#header > div.parallax.full-screen > div > div.parallax-content-inner > div > div > div > h1 {font-size:20px;}
-		.parallax.full-screen .parallax-content-inner .row {background-size: 240px 130px}
-		#header > div.parallax.full-screen > div > div.parallax-content-inner > div > div > div > p > span {font-size: 9px;}
-	/*	#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div {
-		background-size :  480px 180px ; 
-}*/
-#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div {background-size:240px 130px;}
-#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div > div > div > h1 {padding: 20px 25px 20px 25px; }
+		#header .headline h1 { font-size: 26px; line-height: 1.2; }
+		#header .subtitle-headline { font-size: 12px; }
+		.parallax.full-screen .parallax-content-inner .hero-card { padding: 16px 14px; }
 		.hidden-desktop { display: inherit !important; }
 		.visible-desktop { display: none !important; }
 		.visible-phone { display: inherit !important; }
 		.hidden-phone { display: none !important; }
-		#portfolio > div:nth-child(2) > div > ul > li > div {width :80vw;}
-		#portfolio > div:nth-child(2) > div > ul > li:nth-child(1) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(2) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(3) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(4) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(5) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(6) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(7) > div {margin-top:0px;}
-	#portfolio > div:nth-child(2) > div > ul > li:nth-child(8) > div {margin-top:0px;}
 	}
 /* ==========================================================================
    #Align

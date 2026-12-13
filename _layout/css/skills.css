@@ -1,102 +1,174 @@
-/* body {
-  font: 10px sans-serif;
+/* Interactive Project-to-Skill Chord Wheel */
+
+.skill-hint {
+	margin: -20px auto 16px auto;
+	font-size: 13px;
+	color: #666;
+	text-align: center;
 }
 
-.chord path {
-  fill-opacity: .67;
-  stroke: #000;
-  stroke-width: .5px;
-} */
+.skill-wheel-wrapper {
+	width: 100%;
+	max-width: 920px;
+	margin: 0 auto;
+	padding: 0 12px;
+	box-sizing: border-box;
+	text-align: center;
+}
 
-/* body {
-		  font-family: 'Open Sans', sans-serif;
-		  font-size: 12px;
-		  font-weight: 400;
-		  color: #525252;
-		  text-align: center;
-		}	
-		 */
+#skill_svg {
+	display: block;
+	width: 100%;
+	max-width: min(820px, max(320px, calc(100vh - 140px)));
+	height: auto;
+	margin: 0 auto;
+	overflow: visible;
+}
 
 line {
 	stroke: #000;
-	stroke-width: 1.px;
+	stroke-width: 1px;
 }
 
-/* text {
-		  font-size: 8px;
-		} */
-
 path.chord {
-	fill-opacity: .80;
+	fill-opacity: 0.80;
 }
 
 .titles {
-	fill: #3B3B3B;
-	font-size: 12px;
+	fill: #333;
+	font-family: 'PT Sans', sans-serif;
+	font-size: 13px;
 }
 
-.titleLine {
-	stroke: #DCDCDC;
-	shape-rendering: crispEdges;
-}
-
-.title-h3 {
-	margin-top: 20px;
-	margin-bottom: 10px;
-	font-size: 24px;
-	font-weight: 500;
-	line-height: 1.1;
-	color: #3B3B3B;
-}
-
-@media (min-width: 500px) {
-	.explanation {
-		width: 50%;
-		margin: 0 auto;
-	}
-}
-
-#tooltip {
-	color: #454545;
-	opacity: 0;
-	background: #eee;
-	padding: 5px;
-	border: none;
-	border-radius: 5px;
-	position: absolute;
-	z-index: 10;
-	/* visibility: hidden; */
-	/* display: none; */
-	white-space: nowrap;
-	pointer-events: none;
-}
-
-
-#projectdescription {
-	color: #454545;
-	opacity: 0;
-	background: #eee;
-	padding: 5px;
-	border: 1px solid #444;
-	border-radius: 5px;
-	position: absolute;
-	z-index: 10;
-	/* visibility: hidden; */
-	/* display: none; */
-	white-space: nowrap;
+.category-titles {
+	fill: #252525;
+	font-family: 'Oswald', sans-serif;
+	font-size: 14px;
+	font-weight: 400;
+	letter-spacing: 0.6px;
+	text-transform: uppercase;
 }
 
 svg text {
-    -webkit-user-select: none;
-       -moz-user-select: none;
-        -ms-user-select: none;
-            user-select: none;
-}
-svg text::selection {
-    background: none;
+	-webkit-user-select: none;
+	   -moz-user-select: none;
+	    -ms-user-select: none;
+	        user-select: none;
 }
 
-.container-svg{
-	position:relative;
-	z-index: 1; 
+svg text::selection {
+	background: none;
+}
+
+/* Responsive project/skill detail panel */
+#skill-detail-card {
+	display: none;
+	position: relative;
+	max-width: 680px;
+	margin: 18px auto 0 auto;
+	padding: 18px 42px 18px 22px;
+	background: #f8f9fa;
+	border: 1px solid #d8dee4;
+	border-radius: 6px;
+	text-align: left;
+	color: #2c2c2c;
+	box-sizing: border-box;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+#skill-detail-card.active {
+	display: block;
+}
+
+#skill-detail-card h4 {
+	margin: 0 0 8px 0;
+	font-family: 'Oswald', sans-serif;
+	font-size: 18px;
+	font-weight: 400;
+	letter-spacing: 0.4px;
+	color: #1f1f1f;
+	text-transform: uppercase;
+}
+
+.skill-detail-cat {
+	font-family: 'PT Sans', sans-serif;
+	font-size: 13px;
+	font-weight: 400;
+	color: #666;
+	text-transform: none;
+}
+
+.skill-detail-body {
+	margin: 0 0 10px 0;
+	font-size: 14px;
+	line-height: 1.55;
+	text-align: left;
+}
+
+.skill-detail-body a {
+	color: #1a73a8;
+	text-decoration: underline;
+}
+
+.skill-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-top: 8px;
+}
+
+.skill-tag {
+	display: inline-block;
+	padding: 2px 8px;
+	font-size: 12px;
+	line-height: 1.4;
+	background: #fff;
+	border: 1px solid #ccc;
+	border-left-width: 3px;
+	border-radius: 3px;
+	color: #333;
+}
+
+.skill-detail-close {
+	position: absolute;
+	top: 10px;
+	right: 12px;
+	border: none;
+	background: transparent;
+	font-size: 22px;
+	line-height: 1;
+	color: #666;
+	cursor: pointer;
+	padding: 2px 6px;
+}
+
+.skill-detail-close:hover {
+	color: #111;
+}
+
+/* Hide legacy floating tooltip/box safely if present */
+#tooltip,
+#projectdescription {
+	display: none;
+}
+
+@media (max-width: 767px) {
+	.skill-wheel-wrapper {
+		padding: 0 6px;
+	}
+	#skill_svg {
+		max-width: 100%;
+	}
+	#skill-detail-card {
+		margin: 14px 12px 24px 12px;
+		padding: 14px 36px 14px 16px;
+	}
+	#back-to-top2 {
+		left: 12px;
+		bottom: 12px;
+		width: 138px;
+		height: 26px;
+		line-height: 26px;
+		font-size: 11px;
+	}
 }

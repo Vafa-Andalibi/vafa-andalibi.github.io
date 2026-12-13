@@ -28,8 +28,7 @@
  *	#Tabs
  *	#Testimonials
  */
-#skills > div:nth-child(1) > div > div > h1 {width:110px;}
-#header > div.parallax.full-screen.parallax-enabled > div > div.parallax-content-inner > div > div > div > p > span {text-transform: capitalize;}
+/* Cleaned legacy width/text-transform overrides for #skills heading and hero subtitle */
 /* ==========================================================================
    #Accordions
    ========================================================================== */

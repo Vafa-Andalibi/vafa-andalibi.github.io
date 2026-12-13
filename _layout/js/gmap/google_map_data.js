@@ -1,120 +1,75 @@
+window.skillsetCategories = [
+  { key: 'Languages', label: 'Languages', color: '#FFDD89' },
+  { key: 'AI & ML', label: 'AI & ML', color: '#F26223' },
+  { key: 'Security', label: 'Security', color: '#957244' },
+  { key: 'Systems & Infra', label: 'Systems & Infra', color: '#222222' }
+];
+
 var skillset = {
-  'CxSystem': {
-    'Programming/Scripting Languages': ['Python', 'JavaScript', 'HTML/CSS'],
-    'Tools/Frameworks': ['Git', 'Pycharm'],
-    'OS': ['Windows', 'Linux: Ubuntu', 'MacOS'],
-    'Other Skills': ['HPC', 'CI'],
-    'description': `CxSystem is a simulation framework, which operates on personal computers. 
-                        We have tested the simulation software with a simplified version of a comprehensive cortical microcircuit model,
-                         which is available as configuration file. The CxSystem aims at easy testing and buildup of diverse models at single 
-                         cell resolution. Implemented on the top of the Python-based Brian2 simulator, CxSystem supports the main goal of Brian, 
-                         i.e. minimizing development time, by providing the user with a simplified interface. The code is available in 
-                         <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank">GitHub</a>.`
+  'Agentic Pentesting & Triage': {
+    'Languages': ['Python', 'Go'],
+    'AI & ML': ['Agentic AI', 'Applied ML'],
+    'Security': ['Pentesting & AppSec', 'Vuln Triage & SAST'],
+    'Systems & Infra': ['Sandboxing', 'Distributed Systems'],
+    'description': `Designed and built autonomous agentic penetration-testing and auditable vulnerability triage systems with isolated sandbox exploit validation across production services.`
   },
-  'MUD-Visualizer': {
-    'Programming/Scripting Languages': ['JavaScript', 'HTML/CSS'],
-    'Tools/Frameworks': ['Git', 'Electron', 'VS-Code'],
-    'OS': ['Windows', 'Linux: Ubuntu', 'MacOS'],
-    'Other Skills': [],
-    'description': `As a software engineer intern at Cisco, I developed a visualizer for Manufacturer Usage Description (MUD) files. 
-                        The code is available in <a href="https://github.com/Vafa-Andalibi/MUD-Visualizer" target="_blank">GitHub</a>.`
+  'ML Malware Defense': {
+    'Languages': ['Python', 'C / C++'],
+    'AI & ML': ['Applied ML', 'Adversarial ML'],
+    'Security': ['Malware Analysis', 'Binary & Rev. Eng.'],
+    'Systems & Infra': ['Distributed Systems'],
+    'description': `Deployed real-time ML malware inference pipelines, risk-based review systems, and preload malware detection protecting billions of Android devices on Google Play.`
   },
-  'Parking Monitoring': {
-    'Programming/Scripting Languages': ['Wiring'],
-    'Tools/Frameworks': ['Particle IDE'],
-    'OS': ['Linux: Ubuntu'],
-    'Other Skills': ['Prototyping', 'Image Processing'],
-    'description': `In this project we developed a image processing based low-power solution using Particle Photon for parking lots where users can 
-                        check available parking spots online.`
+  'Distributed Code Indexing': {
+    'Languages': ['C / C++', 'Go', 'Python'],
+    'AI & ML': ['Applied ML'],
+    'Security': ['Vuln Triage & SAST'],
+    'Systems & Infra': ['Distributed Systems'],
+    'description': `Engineered large-scale distributed code indexing infrastructure covering hundreds of billions of code entities, cutting search latency by 24x and supporting high-throughput ML inference.`
   },
-  'Paradox Catcher': {
-    'Programming/Scripting Languages': ['Python'],
-    'Tools/Frameworks': ['Git', 'UML', 'Pycharm'],
-    'OS': ['Linux: Ubuntu'],
-    'Other Skills': ['Machine Learning'],
-    'description': `ParadoxCatcher is a tool to generate valid configurations for spoofing to resist web tracking. 
-                        The code is available in <a href="https://github.com/ParadoxCatcher/ParadoxCatcher" target="_blank">GitHub</a> 
-                        and the paper is available <a href="https://helda.helsinki.fi/bitstream/handle/10138/232259/And.pdf?sequence=1" target="_blank">here</a>.`
+  'Cloud Security Reviews': {
+    'Languages': ['Go', 'Python'],
+    'AI & ML': [],
+    'Security': ['Pentesting & AppSec', 'Vuln Triage & SAST'],
+    'Systems & Infra': ['Cloud & K8s', 'Sandboxing'],
+    'description': `Part of the federated security team for Google Distributed Cloud (GDC), conducting security design reviews for new features, exception reviews, vulnerability management and remediation, and pentesting.`
   },
-  'Securtle': {
-    'Programming/Scripting Languages': ['Python'],
-    'Tools/Frameworks': ['Git'],
-    'OS': ['Linux: Raspbian'],
-    'Other Skills': ['Prototyping'],
-    'description': `Securtle uses simple colors, changing hues, intensity, and adding a blinking feature, to communicate the risk level of a home network. 
-                Securtle uses both passive and active BL/BLE and Wi-Fi tools to rate  the real timerisks of a specific local installations of 
-                    Internet of Things (IoT). `
+  'Tureis (SenSys \'27)': {
+    'Languages': ['Python'],
+    'AI & ML': ['Transformers', 'Applied ML'],
+    'Security': ['IoT & Network Sec'],
+    'Systems & Infra': ['Edge & Embedded'],
+    'description': `Accepted at ACM SenSys 2027. A self-supervised, sub-megabyte encoder-only Transformer for single- and multi-failure sensor localization in smart homes running locally on Raspberry Pi gateways. Preprint on <a href="https://arxiv.org/abs/2603.10038" target="_blank" rel="noopener">arXiv</a>.`
   },
-
-  'Auto-Scheduler': {
-    'Programming/Scripting Languages': ['Google Apps Script'],
-    'Tools/Frameworks': ['G-Suite'],
-    'OS': [],
-    'Other Skills': [],
-    'description': `Google-Tasks-Autoscheduler reads from the note section of the tasks in your Google Tasks and automatically plan your daily routine in an 
-                        efficient way so to meet your goals. The tasks are either recurrent, e.g. practice 
-                        piano every two days, or one-time, e.g. Math Exercise, or extendable deadlines, e.g. weekly assignments. 
-                        The code is available in <a href="https://github.com/Vafa-Andalibi/google-tasks-autoscheduler" target="_blank">GitHub</a>.`
+  'MUD-Visualizer (Black Hat \'20)': {
+    'Languages': ['JavaScript'],
+    'AI & ML': [],
+    'Security': ['IoT & Network Sec'],
+    'Systems & Infra': ['Edge & Embedded'],
+    'description': `Open-source conflict analyzer and visualizer for IETF RFC 8520 Manufacturer Usage Description (MUD) policies built during my Cisco internship. Presented at Black Hat USA Arsenal 2020, demoed to NIST NCCoE/MITRE, and forked by NIST (NIST-MUD) and CIRA Labs. Available on <a href="https://github.com/iot-onboarding/mud-visualizer" target="_blank" rel="noopener">GitHub</a> and <a href="https://mudmaker.org" target="_blank" rel="noopener">mudmaker.org</a>.`
   },
-  'Cloudmesh': {
-    'Programming/Scripting Languages': ['Python'],
-    'Tools/Frameworks': ['Git', 'Pycharm'],
-    'OS': ['Windows', 'Linux: Ubuntu', 'MacOS'],
-    'Other Skills': ['DevOps', 'CI'],
-    'description': `I had the opportunity to contribute to Cloudmesh project. 
-                        Cloudmesh enables you to access multi-cloud environments such as AWS, Azure, Google, and OpenStack Clouds very easily. 
-                        The repository that I was mostly contributed to is available in <a href="https://github.com/cloudmesh/cloudmesh-cloud" target="_blank">GitHub</a>.
-                        `
+  'ParadoxCatcher (HICSS \'22)': {
+    'Languages': ['Python'],
+    'AI & ML': ['Applied ML', 'Adversarial ML'],
+    'Security': ['Pentesting & AppSec'],
+    'Systems & Infra': [],
+    'description': `Markov-model configuration generator for human-centered browser anti-fingerprinting (HICSS-55 Best Paper Award Nominee). Code on <a href="https://github.com/ParadoxCatcher/ParadoxCatcher" target="_blank" rel="noopener">GitHub</a> and paper <a href="http://hdl.handle.net/10125/80257" target="_blank" rel="noopener">here</a>.`
   },
-
-  'Activity Trackers': {
-    'Programming/Scripting Languages': ['Python'],
-    'Tools/Frameworks': ['Pycharm'],
-    'OS': ['Windows'],
-    'Other Skills': ['Machine Learning'],
-    'description': `In this project the performance of six activity trackers were evaluated and a regression-based method were proposed to 
-                        improve the precision of the trackers. The paper is available <a href="https://www.researchgate.net/profile/Francois_Christophe/publication/277475610_Data_Correction_for_Seven_Activity_Trackers_Based_on_Regression_Models/links/55b7398208aed621de04539e/Data-Correction-for-Seven-Activity-Trackers-Based-on-Regression-Models.pdf" target="_blank">here</a>.`
+  'Securtle (BSidesSTL \'19)': {
+    'Languages': ['Python'],
+    'AI & ML': [],
+    'Security': ['IoT & Network Sec'],
+    'Systems & Infra': ['Edge & Embedded'],
+    'description': `Ambient home-network security prototype on Raspberry Pi combining passive and active Bluetooth/BLE and Wi-Fi scanning to communicate real-time IoT network risk (presented at BSidesSTL 2019).`
   },
-  'CUDA-Cox': {
-    'Programming/Scripting Languages': ['CUDA', 'Python'],
-    'Tools/Frameworks': ['Pycharm'],
-    'OS': ['Linux: Ubuntu'],
-    'Other Skills': ['HPC'],
-    'description': `The Cox method has been thoroughly tested using multiple sets of data generated by the neural network model. 
-                        In this project attempts are made to implement the Cox method in CUDA to speed up the runtime. The code is available in 
-                        <a href="https://github.com/Vafa-Andalibi/CUDA_Cox" target="_blank">GitHub</a> and the paper is available
-                        <a href="https://ieeexplore.ieee.org/abstract/document/7549047" target="_blank">here</a>.
-                        `
-  },
-  'Dark-Sky': {
-    'Programming/Scripting Languages': ['C'],
-    'Tools/Frameworks': ['Git', 'CLion', 'KiCAD', 'CubeMX'],
-    'OS': ['Linux: Ubuntu'],
-    'Other Skills': ['Embedded Design', 'Prototyping'],
-    'description': `Design and implementation of a light pollution measurement system for Hoosier National Forest,
-                        including specification, hardware, software, and mechanical/environmental design. More information about the project is a available
-                        <a href="https://shc.indiana.edu/doc/Final%20Bryce-Dark-Skies-Report.pdf" target="_blank">here</a>.`
-  },
-  'Receptive Fields': {
-    'Programming/Scripting Languages': ['Matlab'],
-    'Tools/Frameworks': ['Git'],
-    'OS': ['Linux: Ubuntu'],
-    'Other Skills': [],
-    'description': `Design and implementation of a GUI in Matlab for receptive field analysis using spike triggered averaging.`
-  },
-  'Vulnerability Inventory': {
-    'Programming/Scripting Languages': ["Go"],
-    'Tools/Frameworks': ["AWS", "Lambda", "Datadog"],
-    'OS': ["Mac"],
-    'Other Skills': ["Software Design"]
-  },
-  // '': { 
-  //         'Programming/Scripting Languages': [], 
-  //         'Tools/Frameworks': [], 
-  //         'OS': [], 
-  //         'Other Skills': [] 
-  //     },
-}
+  'CxSystem2 & CUDA-Cox': {
+    'Languages': ['Python', 'C / C++', 'CUDA'],
+    'AI & ML': ['Applied ML'],
+    'Security': [],
+    'Systems & Infra': ['GPU / HPC', 'Distributed Systems'],
+    'description': `Open-source GPU-accelerated computational modeling tools: CxSystem/CxSystem2 cortical simulator (EU Human Brain Project Infrastructure Voucher, <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>) and CUDA-Cox effective connectivity analysis (IEEE JSTSP, <a href="https://github.com/Vafa-Andalibi/CUDA_Cox" target="_blank" rel="noopener">GitHub</a>).`
+  }
+};
 
 var journal_bibtex = [
 
@@ -122,11 +77,42 @@ var journal_bibtex = [
 ]
 
 var conference_bibtex = [
+  `@inproceedings{borhani2027tureis,
+    title={Tureis: Transformer-based Unified Resilience for IoT Devices in Smart Homes},
+    author={Borhani, Alireza and Andalibi, Vafa and Asgari, Bahar},
+    booktitle={Proceedings of the ACM Conference on Embedded Networked Sensor Systems (SenSys)},
+    year={2027},
+    note={Accepted, May 2027},
+    url={https://arxiv.org/abs/2603.10038}
+  }`,
+  `@inproceedings{abbott2023kids,
+    title={Kids, Cats, and Control: Designing Privacy and Security Dashboards for IoT Home Devices},
+    author={Abbott, Jacob and Dev, Jayati and Kim, DongInn and Gopavaram, Shakthidhar Reddy and Iyer, Meera and Sadam, Shivani and Mare, Shrirang and Ringenberg, Tatiana Renae and Andalibi, Vafa and Camp, L Jean},
+    booktitle={Proceedings of the Symposium on Usable Security (USEC / NDSS Workshop)},
+    year={2023}
+  }`,
+  `@article{garnier2023biophysical,
+    title={Biophysical Parameters Control Signal Transfer in Spiking Network},
+    author={Garnier Artiñano, Tomás and Andalibi, Vafa and Atula, Iiris and Maestri, Matteo and Vanni, Simo},
+    journal={Frontiers in Computational Neuroscience},
+    volume={17},
+    year={2023},
+    url={https://doi.org/10.3389/fncom.2023.1011814}
+  }`,
+  `@inproceedings{abbott2022privacy,
+    title={Privacy Lessons Learnt from Deploying an IoT Ecosystem in the Home},
+    author={Abbott, Jacob and Dev, Jayati and Kim, DongInn and Gopavaram, Shakthidhar Reddy and Iyer, Meera and Sadam, Shivani and Mare, Shrirang and Ringenberg, Tatiana Renae and Andalibi, Vafa and Camp, L Jean},
+    booktitle={Proceedings of the ACM European Symposium on Usable Security (EuroUSEC)},
+    pages={98--110},
+    year={2022}
+  }`,
   `@inproceedings{andalibi2022criteria,
-    title={Criteria and Analysis for Human-Centered Browser Fingerprinting Countermeasures },
+    title={Criteria and Analysis for Human-Centered Browser Fingerprinting Countermeasures},
     author={Andalibi, Vafa and Sadeqi Azer, Erfan and Camp, L Jean},
-    booktitle={Hawaii International Conference on System Sciences (HICSS)},
+    booktitle={Proceedings of the 55th Hawaii International Conference on System Sciences (HICSS)},
     year={2022},
+    note={Best Paper Award Nominee, Software Technology Track},
+    url={http://hdl.handle.net/10125/80257}
   }`,
   `@inproceedings{andalibi2021visualization,
     title={Is Visualization Enough? Evaluating the Efficacy of MUD-Visualizer in Enabling Ease of Deployment for Manufacturer Usage Description (MUD)},
@@ -215,7 +201,7 @@ var conference_bibtex = [
   `@article{christophe2015survey,
         title={Survey and evaluation of neural computation models for bio-integrated systems},
         author={Christophe, Francois and Andalibi, Vafa and Laukkarinen, Teemu and Mikkonen, Tommi and Koskimies, Kai},
-        booktitlejournal={Nano Communication Networks},
+        journal={Nano Communication Networks},
         volume={6},
         number={4},
         pages={155--165},

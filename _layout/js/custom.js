@@ -304,6 +304,11 @@
 
 				$("#mobile-menu li, #mobile-menu li a, #mobile-menu ul").attr("style", "");
 
+				$("#mobile-menu a").click(function () {
+					$("#mobile-menu").slideUp(200);
+					$("#mobile-menu-trigger").removeClass("mobile-menu-opened").addClass("mobile-menu-closed");
+				});
+
 			}
 
 		}
@@ -440,8 +445,9 @@
 				var target = $(this.hash);
 				target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
 				if (target.length) {
+					var navOffset = $(window).width() > 1024 ? 55 : 0;
 					$('html,body').animate({
-						scrollTop: target.offset().top
+						scrollTop: Math.max(0, target.offset().top - navOffset)
 					}, 700);
 					return false;
 				}
@@ -690,22 +696,12 @@
 		// 	});
 		// }
 
-		var psst_already_shown = false;
-		window.addEventListener("scroll", function () {
-
-			var elementTarget = document.getElementById("just-before-skills");
-			if (window.scrollY > (elementTarget.offsetTop + elementTarget.offsetHeight)) {
-				if (!psst_already_shown == true) {
-					setTimeout(function () {
-						$('#back-to-top3').addClass('show');
-					}, 2500);
-
-					setTimeout(function () {
-						$('#back-to-top3').removeClass('show');
-					}, 7000);
-					psst_already_shown = true;
-				}
-
+		$('.obf-email').on('click', function (e) {
+			e.preventDefault();
+			var user = $(this).data('u');
+			var domain = $(this).data('d');
+			if (user && domain) {
+				window.location.href = 'mailto:' + user + '@' + domain;
 			}
 		});
 

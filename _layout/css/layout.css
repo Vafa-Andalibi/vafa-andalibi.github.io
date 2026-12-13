@@ -31,7 +31,125 @@
    #General Layout 
    ========================================================================== */
 
-	#wrap { background-color: #fff; }
+	html, body { overflow-x: hidden; }
+	#wrap { background-color: #fff; overflow-x: hidden; }
+	.org-logo {
+		display: block;
+		max-width: 150px;
+		max-height: 54px;
+		width: auto;
+		height: auto;
+		margin: 8px 0 10px 0;
+	}
+	.org-logo-wide {
+		max-width: 185px;
+		max-height: 56px;
+	}
+	.hero-google-logo {
+		display: inline-block;
+		height: 1.35em;
+		width: auto;
+		vertical-align: middle;
+		margin-left: 4px;
+	}
+	.profile-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		margin-top: 8px;
+	}
+	.profile-links a {
+		display: inline-block;
+		padding: 3px 9px;
+		font-size: 12px;
+		border: 1px solid #d0d7de;
+		border-radius: 3px;
+		color: #1f5a85;
+		text-decoration: none;
+		background: #f8f9fa;
+	}
+	.profile-links a:hover {
+		background: #252525;
+		color: #fff;
+		border-color: #252525;
+	}
+	.pub-scholar-bar {
+		text-align: center;
+		margin: -25px 0 35px 0;
+		font-size: 14px;
+	}
+	.pub-scholar-bar a {
+		color: #1f5a85;
+		text-decoration: underline;
+	}
+	.pub-entry {
+		float: none !important;
+		margin-left: 0 !important;
+		margin-bottom: 18px;
+		padding-bottom: 14px;
+		border-bottom: 1px solid #ececec;
+	}
+	.pub-entry:last-child {
+		border-bottom: none;
+	}
+	.pub-title {
+		margin: 0 0 4px 0;
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 1.4;
+		color: #222;
+	}
+	.pub-title a {
+		color: #1a5c8a;
+		text-decoration: none;
+	}
+	.pub-title a:hover {
+		text-decoration: underline;
+	}
+	.pub-meta {
+		margin: 0;
+		font-size: 13.5px;
+		line-height: 1.5;
+		color: #555;
+	}
+	.pub-note {
+		color: #1a5c8a;
+		font-weight: 700;
+	}
+	.honors-img {
+		display: block;
+		max-width: 100%;
+		width: 440px;
+		height: auto;
+		margin-top: 14px;
+		border-radius: 3px;
+	}
+	.contact-links-grid {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+		margin-top: 18px;
+	}
+	.contact-link-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 11px 18px;
+		border: 1px solid rgba(255, 255, 255, 0.75);
+		border-radius: 3px;
+		color: #fff !important;
+		font-family: 'Oswald', sans-serif;
+		font-size: 14px;
+		letter-spacing: 0.6px;
+		text-transform: uppercase;
+		text-decoration: none !important;
+		background: rgba(0, 0, 0, 0.35);
+		transition: background 0.2s ease, border-color 0.2s ease;
+	}
+	.contact-link-btn:hover {
+		background: #252525;
+		border-color: #fff;
+	}
 	/* #skills > div:nth-child(3) > div:nth-child(3) > div.row > div > div > div.progress-bar-description {font-size: 10px;}
 	#skills > div:nth-child(3) > div:nth-child(3) > div.row > div > div > div.progress-bar {height : 4px; }
 	#skills > div:nth-child(3) > div:nth-child(3) > div.row > div> div > div.progress-bar-description > span {font-size: 9px;}
@@ -555,16 +673,22 @@
 	
 	#skills .headline p span { background-color: #fff; }
 	
-	.interests-list { list-style: none; }
+	.interests-list {
+		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 24px 28px;
+		margin: 0;
+		padding: 0;
+	}
 	
 	.interests-list li {
 		position: relative;
-		float: left;
-		margin-right: 30px;
+		float: none;
+		margin: 0;
 		text-align: center;
 	}
-	
-	.interests-list li:last-child { margin-right: 0; }
 	
 	.interests-list li > p { margin-bottom: 0; }
 	
@@ -573,7 +697,7 @@
 		width: 70px;
 		height: 70px;
 		border: 1px solid #252525;
-		margin-bottom: 25px;
+		margin: 0 auto 14px auto;
 		color: #252525;
 		font-size: 25px;
 		line-height: 70px;
@@ -581,38 +705,47 @@
 	
 	.interest-details {
 		position: absolute;
-		top: -45px;
-		left: -45px;
-		width: 200px;
+		bottom: 100%;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 240px;
+		z-index: 20;
+		margin-bottom: 10px;
 		-webkit-box-sizing: border-box;
 		   -moz-box-sizing: border-box;
 				box-sizing: border-box;
-		padding: 25px;
-		background-color: rgba(0, 0, 0, 0.9);
+		padding: 18px;
+		background-color: rgba(0, 0, 0, 0.92);
 		color: #fff;
 		text-align: left;
 		opacity: 0;
-		-webkit-transition: opacity 0.3s;
-			 -o-transition: opacity 0.3s;
-				transition: opacity 0.3s;
+		pointer-events: none;
+		border-radius: 4px;
+		-webkit-transition: opacity 0.25s;
+			 -o-transition: opacity 0.25s;
+				transition: opacity 0.25s;
 	}
 	
-	.interests-list li:first-child .interest-details { left: 0; }
+	.interests-list li:first-child .interest-details { left: 0; transform: none; }
+	.interests-list li:last-child .interest-details { left: auto; right: 0; transform: none; }
 	
 	.interest-details i { 
 		display: inline-block;
-		margin: 0 15px 20px 0;
-		font-size: 25px; 
+		margin: 0 10px 12px 0;
+		font-size: 22px; 
 		vertical-align: text-top;
 	}
 	
 	.interest-details p {
-		font-size: 14px;
-		line-height: 24px;
+		font-size: 13px;
+		line-height: 20px;
 		margin-bottom: 0; 
 	}
 	
-	.interests-list li:hover .interest-details { opacity: 1; }
+	.interests-list li:hover .interest-details {
+		opacity: 1;
+		pointer-events: auto;
+	}
       
 /* #Portfolio
    ========================================================================== */
@@ -812,7 +945,7 @@
 /* #Contact
    ========================================================================== */
    	
-	#contact { padding-bottom: 110px; }
+	#contact { padding-bottom: 140px; }
 	#contact.parallax { margin-bottom: 0; }
 	#contact .headline { margin-bottom: 80px; }
    
@@ -997,11 +1130,11 @@
 		
 		#footer{}	
 
-		.row { padding: 0 40px; }
+		.row { padding: 0 20px; }
 		
 		.row .row { 
 			width: auto; 
-			padding: 0 20px; 
+			padding: 0; 
 			margin: 0; 
 		}
 		
@@ -1043,26 +1176,35 @@
 		
 		/* Skills */
 		
+		.interests-list {
+			display: block;
+		}
 		.interests-list li {
 			float: none;
 			margin-right: 0;
-			margin-bottom: 50px;
-			text-align: center; 
+			margin-bottom: 20px;
+			text-align: left; 
 		}
 		
 		.interests-list li:last-child { margin-bottom: 0; }
 		.interests-list li > p { display: none; }
 		
-		.interest-details {
+		.interest-details,
+		.interests-list li:first-child .interest-details,
+		.interests-list li:last-child .interest-details {
 			position: relative;
 			top: 0;
+			bottom: auto;
 			left: 0;
+			right: auto;
+			transform: none;
 			width: 100%;
-			border: 1px solid #252525;
-			margin: 15px 0;
-			background-color: transparent;
+			border: 1px solid #d5d5d5;
+			margin: 10px 0;
+			background-color: #fafafa;
 			color: #252525;
 			opacity: 1;
+			pointer-events: auto;
 		}
 		
 		/* Contact */
@@ -1079,7 +1221,7 @@
 
 	@media only screen and (min-width: 480px) and (max-width: 767px) {
 		
-		.row { padding: 0 40px; }
+		.row { padding: 0 24px; }
 		
 		#mobile-menu-trigger { right: 30px; }
 		

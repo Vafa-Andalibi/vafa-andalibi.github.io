@@ -1,24 +1,88 @@
-function bibtex_sorter(a, b) { return a.entryTags.year > b.entryTags.year ? -1 : b.entryTags.year > a.entryTags.year ? 1 : a.entryTags.title > b.entryTags.title ? -1 : 1 }
-var parsed_journal_bibtex = [],
-    cit_idx;
-for (cit_idx in journal_bibtex) parsed_journal_bibtex.push(bibtexParse.toJSON(journal_bibtex[cit_idx])[0]);
-var parsed_conference_bibtex = [];
-for (cit_idx in conference_bibtex) parsed_conference_bibtex.push(bibtexParse.toJSON(conference_bibtex[cit_idx])[0]);
-parsed_journal_bibtex.sort(bibtex_sorter);
-parsed_conference_bibtex.sort(bibtex_sorter);
-var paper_template = "",
-    j_idx;
-for (j_idx in parsed_journal_bibtex) {
-    var book_journal_title;
-    parsed_journal_bibtex[j_idx].entryTags.booktitle ? book_journal_title = parsed_journal_bibtex[j_idx].entryTags.booktitle : book_journal_title = parsed_journal_bibtex[j_idx].entryTags.journal;
-    paper_template += '<div class="span12">\n\t\t\t\t\t<h2>\n                    <p style="font-size:18px;text-align: justify; line-height: normal;">';
-    paper_template += parsed_journal_bibtex[j_idx].entryTags.title + "</br>";
-    paper_template += '<span style="font-size:13px;">' + parsed_journal_bibtex[j_idx].entryTags.author +
-        "</br>";
-    paper_template += book_journal_title + ", " + parsed_journal_bibtex[j_idx].entryTags.year;
-    paper_template += "</span></p></h2></div>"
-}
-$("#journal-papers").append(paper_template);
-paper_template = "";
-for (j_idx in parsed_conference_bibtex) paper_template += '<div class="span12">\n\t\t\t\t\t<h2>\n                    <p style="font-size:18px;text-align: justify; line-height: normal;">', paper_template += parsed_conference_bibtex[j_idx].entryTags.title + "</br>", paper_template += '<span style="font-size:13px;">' + parsed_conference_bibtex[j_idx].entryTags.author + "</br>", paper_template += parsed_conference_bibtex[j_idx].entryTags.booktitle + ", " + parsed_conference_bibtex[j_idx].entryTags.year, paper_template += "</span></p></h2></div>";
-$("#conference-papers").append(paper_template);
+(function () {
+  "use strict";
+
+  function cleanLatex(str) {
+    if (!str) return "";
+    return str
+      .replace(/\{\\c\{c\}\}/g, "ç")
+      .replace(/\\~\{n\}/g, "ñ")
+      .replace(/\\&/g, "&")
+      .replace(/---/g, "—")
+      .replace(/--/g, "–")
+      .replace(/[{}]/g, "")
+      .trim();
+  }
+
+  function formatAuthors(raw) {
+    if (!raw) return "";
+    var cleaned = cleanLatex(raw);
+    var parts = cleaned.split(/\s+and\s+/i).map(function (name) {
+      var trimmed = name.trim();
+      if (trimmed.indexOf(",") !== -1) {
+        var split = trimmed.split(",");
+        trimmed = (split[1] ? split[1].trim() + " " : "") + split[0].trim();
+      }
+      if (/Andalibi/i.test(trimmed)) {
+        return "<strong>" + trimmed + "</strong>";
+      }
+      return trimmed;
+    });
+    return parts.join(", ");
+  }
+
+  function bibtexSorter(a, b) {
+    var ya = parseInt(a.entryTags.year, 10) || 0;
+    var yb = parseInt(b.entryTags.year, 10) || 0;
+    if (ya !== yb) return yb - ya;
+    return (a.entryTags.title || "").localeCompare(b.entryTags.title || "");
+  }
+
+  function renderEntries(rawList, targetSelector) {
+    var parsed = [];
+    for (var i = 0; i < rawList.length; i++) {
+      var res = bibtexParse.toJSON(rawList[i]);
+      if (res && res[0]) parsed.push(res[0]);
+    }
+    parsed.sort(bibtexSorter);
+
+    var html = "";
+    for (var j = 0; j < parsed.length; j++) {
+      var tags = parsed[j].entryTags;
+      var title = cleanLatex(tags.title);
+      var authors = formatAuthors(tags.author);
+      var venue = cleanLatex(tags.booktitle || tags.journal || "");
+      var year = cleanLatex(tags.year);
+      var note = cleanLatex(tags.note);
+      var url = tags.url ? tags.url.trim() : "";
+
+      var titleHtml = url
+        ? '<a href="' + url + '" target="_blank" rel="noopener">' + title + "</a>"
+        : title;
+
+      var noteHtml = note ? ' <span class="pub-note">(' + note + ")</span>" : "";
+
+      html +=
+        '<div class="span12 pub-entry">' +
+        '<p class="pub-title">' + titleHtml + "</p>" +
+        '<p class="pub-meta">' +
+        authors +
+        "<br>" +
+        "<em>" + venue + "</em>" +
+        (year ? ", " + year : "") +
+        noteHtml +
+        "</p>" +
+        "</div>";
+    }
+
+    if (html) {
+      $(targetSelector).append(html);
+    }
+  }
+
+  if (typeof journal_bibtex !== "undefined" && journal_bibtex.length) {
+    renderEntries(journal_bibtex, "#journal-papers");
+  }
+  if (typeof conference_bibtex !== "undefined" && conference_bibtex.length) {
+    renderEntries(conference_bibtex, "#conference-papers");
+  }
+})();
