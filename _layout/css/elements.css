@@ -933,43 +933,55 @@
 	
 	.parallax.full-screen { margin-bottom: 0; }
 	
-	.parallax.full-screen .parallax-content-inner {
+	.parallax.full-screen .parallax-content-inner { /* 3 */
 		position: absolute;
 		top: 50%;
 		right: 0;
 		left: 0;
-		margin-top: -65px;
+		transform: translateY(-50%);
+		margin-top: 0;
 	}
 	
-	.parallax.full-screen .headline { border-bottom: none; }
+	.parallax.full-screen .headline {
+		border: 1px solid rgba(255, 255, 255, 0.85);
+		padding: 24px 36px 22px 36px;
+		max-width: 100%;
+		box-sizing: border-box;
+	}
 	
 	.parallax.full-screen .headline:before,
 	.parallax.full-screen .headline:after {
-		position: absolute;
-		bottom: 0;
-		border-bottom: 1px solid #fff;
-		width: 55px;
-		content: "";
+		display: none;
+		content: none;
 	}
-	
-	.parallax.full-screen .headline:before { left: 0; }
-	.parallax.full-screen .headline:after { right: 0; }
 	
 	.parallax.full-screen .headline h1 {
-		padding: 30px 40px 40px 40px;
-		/*font-size: 72px;*/
-		font-size : 72px;
-		line-height: 53px;
+		padding: 0 0 12px 0;
+		font-size: 64px;
+		line-height: 1.08;
+		letter-spacing: 2px;
 	}
 	
-	.parallax.full-screen .headline p { 
-		top : auto;
-		bottom: -30px;
+	.parallax.full-screen .headline p {
+		position: static;
+		margin: 0;
 		color: #fff;
-		font-size: 18px;
+		font-size: 19px;
+		line-height: 1.4;
+		letter-spacing: 0.4px;
+		text-transform: none;
 	}
 	
-	.parallax.full-screen .headline p span { background-color: transparent; 	}
+	.parallax.full-screen .headline p span {
+		background-color: transparent;
+		display: inline-flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 0 4px;
+		padding: 0;
+		height: auto;
+	}
 
 	.parallax.full-screen a {
 		background-color: black ; 
@@ -999,11 +1011,16 @@
 	
 	@media (max-width: 767px) {
 		
-		
-		.parallax.full-screen .headline h1 { font-size: 45px; }
-		
-		.parallax.full-screen .headline:before,
-		.parallax.full-screen .headline:after { width: 15px; }
+		.parallax.full-screen .headline {
+			padding: 18px 18px 16px 18px;
+		}
+		.parallax.full-screen .headline h1 {
+			font-size: 36px;
+			padding-bottom: 8px;
+		}
+		.parallax.full-screen .headline p {
+			font-size: 15px;
+		}
 		
 		.parallax .tabs-container .tabs-menu li:first-child a { border-top-color: #fff; }
 		

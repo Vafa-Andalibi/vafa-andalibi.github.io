@@ -131,8 +131,8 @@
  .parallax.full-screen .parallax-content-inner .hero-card {
  	display: inline-block;
  	max-width: 92%;
- 	padding: 26px 40px;
- 	background-color: rgba(0, 0, 0, 0.74);
+ 	padding: 20px 26px;
+ 	background-color: rgba(0, 0, 0, 0.78);
  	border-radius: 4px;
  	box-sizing: border-box;
  }
@@ -337,9 +337,9 @@
 					box-sizing: border-box;
 			margin-left: 0;
 		}
-		#header .headline h1 { font-size: 32px; line-height: 1.2; }
+		#header .headline h1 { font-size: 32px; line-height: 1.15; }
 		#header .subtitle-headline { font-size: 14px; }
-		.parallax.full-screen .parallax-content-inner .hero-card { padding: 20px 22px; }
+		.parallax.full-screen .parallax-content-inner .hero-card { padding: 14px; }
 		.hidden-desktop { display: inherit !important; }
 		.visible-desktop { display: none !important; }
 		.visible-phone { display: inherit !important; }

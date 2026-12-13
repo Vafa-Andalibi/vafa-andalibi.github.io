@@ -47,10 +47,10 @@
 	}
 	.hero-google-logo {
 		display: inline-block;
-		height: 1.35em;
+		height: 2.05em;
 		width: auto;
 		vertical-align: middle;
-		margin-left: 4px;
+		margin: -3px 0 -4px -2px;
 	}
 	.profile-links {
 		display: flex;

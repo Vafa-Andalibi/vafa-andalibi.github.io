@@ -67,7 +67,7 @@ var skillset = {
     'AI & ML': ['Applied ML'],
     'Security': [],
     'Systems & Infra': ['GPU / HPC', 'Distributed Systems'],
-    'description': `Open-source GPU-accelerated computational modeling tools: CxSystem/CxSystem2 cortical simulator (EU Human Brain Project Infrastructure Voucher, <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>) and CUDA-Cox effective connectivity analysis (IEEE JSTSP, <a href="https://github.com/Vafa-Andalibi/CUDA_Cox" target="_blank" rel="noopener">GitHub</a>).`
+    'description': `Open-source GPU-accelerated computational modeling tools: CxSystem/CxSystem2 cortical simulator (EU Human Brain Project Infrastructure Voucher, <a href="https://github.com/VisualNeuroscience-UH/CxSystem2" target="_blank" rel="noopener">GitHub</a>) and CUDA-Cox effective connectivity analysis (<a href="https://ieeexplore.ieee.org/abstract/document/7549047" target="_blank" rel="noopener">IEEE JSTSP</a>).`
   }
 };
 
