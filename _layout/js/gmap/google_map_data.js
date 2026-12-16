@@ -80,6 +80,14 @@ var security_bibtex = [
     note={Accepted, May 2027},
     url={https://arxiv.org/abs/2603.10038}
   }`,
+  `@inproceedings{caven2024sbom,
+    title={Using an SBOM to Mitigate a Lemons Market},
+    author={Caven, Peter J and Ma, Xinyao and Andalibi, Vafa and Camp, L Jean},
+    booktitle={Proceedings of the Cyber Supply Chain Risk Management for Critical Systems Conference (CySCRM), Pacific Northwest National Laboratory (PNNL)},
+    pages={38--45},
+    year={2024},
+    url={https://www.pnnl.gov/sites/default/files/media/file/Using%20an%20SBOM%20to%20Mitigate%20a%20Lemons%20Market%20Chaoro.pdf}
+  }`,
   `@inproceedings{abbott2023kids,
     title={Kids, Cats, and Control: Designing Privacy and Security Dashboards for IoT Home Devices},
     author={Abbott, Jacob and Dev, Jayati and Kim, DongInn and Gopavaram, Shakthidhar Reddy and Iyer, Meera and Sadam, Shivani and Mare, Shrirang and Ringenberg, Tatiana Renae and Andalibi, Vafa and Camp, L Jean},
